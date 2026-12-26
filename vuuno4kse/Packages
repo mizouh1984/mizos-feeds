@@ -182,12 +182,13 @@ Priority: optional
 
 Package: directfb-dbg
 Version: 1.7.7-r0
+Recommends: freetype-dbg, glibc-dbg, libgcc-dbg, libjpeg-turbo-dbg, libpng-dbg, libstdc++-dbg, vuplus-libgles-vuuno4kse-dbg, zlib-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 2f21bbc5f47597771184edbc998f6828
-SHA256sum: 2da90cec9f9b42f892bcff35b2bd0340721622af0cf9ad0f50ef619b5afacbbf
-Size: 4943076
+MD5Sum: 9e69a0863ec28896ee49216830015119
+SHA256sum: 6db1d712a68973e614e776a815217e26b7a9854da18a3d8ef9fa6883dff7293a
+Size: 4943140
 Filename: directfb-dbg_1.7.7-r0_vuuno4kse.ipk
 Source: directfb_1.7.7.bb
 Description: Graphics abstraction library for the Linux Framebuffer Device - Debugging files
@@ -198,13 +199,13 @@ Priority: optional
 
 Package: directfb-dev
 Version: 1.7.7-r0
-Recommends: directfb (= 1.7.7-r0), freetype-dev, jpeg-dev, libpng-dev, vuplus-libgles-vuuno4kse-dev, zlib-dev
+Recommends: directfb (= 1.7.7-r0), freetype-dev, glibc-dev, jpeg-dev, libgcc-dev, libjpeg-turbo-dev, libpng-dev, libstdc++-dev, vuplus-libgles-vuuno4kse-dev, zlib-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 14c367d51e352bd2348a78e18b03967a
-SHA256sum: 6c31b7f3bccc519cb7f85c1c1f07c922cd687eb923b9fdba4958dbc32520b9ad
-Size: 253372
+MD5Sum: e393c39ddf79db812af46f8ed7705c59
+SHA256sum: e940fd0977eaf706b030f233ad2804ce15c8cec30163f1652911abdf6b3b0bb3
+Size: 253394
 Filename: directfb-dev_1.7.7-r0_vuuno4kse.ipk
 Source: directfb_1.7.7.bb
 Description: Graphics abstraction library for the Linux Framebuffer Device - Development files
@@ -231,12 +232,13 @@ Priority: optional
 
 Package: directfb
 Version: 1.7.7-r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libfreetype6 (>= 2.13.3), libgcc1 (>= 15.2.0), libjpeg62 (>= 3.1.2), libpng16-16 (>= 1.6.50), libstdc++6 (>= 15.2.0), libz1 (>= 1.3.1), vuplus-libgles-vuuno4kse (>= 17.1)
 Section: libs
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 3847b3ee150633c81c8d75ee8888f2e5
-SHA256sum: 3b189d3b21df170e9376bc4223211af2ba9e39e353aad4e74ef1277c2d9d9ab9
-Size: 1009754
+MD5Sum: 5a4ea7325586c7298bd2f0c94c434518
+SHA256sum: de69cb2cade1dc9b2de2d463781c3de65e30adc9cb99e519121cc60e4ae1bad9
+Size: 1009868
 Filename: directfb_1.7.7-r0_vuuno4kse.ipk
 Source: directfb_1.7.7.bb
 Description: Graphics abstraction library for the Linux Framebuffer Device
@@ -246,16 +248,16 @@ License: LGPL-2.1-only
 Priority: optional
 
 Package: enigma-info
-Version: 1.0-r20261224-vuuno4kse
+Version: 1.0-r20261226-vuuno4kse
 Replaces: enigma-kernel-module
 Conflicts: enigma-kernel-module
 Section: base
 Architecture: vuuno4kse
 Maintainer: oe-alliance team
-MD5Sum: 1762e2bf394e501091c3a38e64515aae
-SHA256sum: f20cabcabd3a2b3c3adc9ac584826b5ab3b453bb34700cd9c316e958e6c940fc
+MD5Sum: 32af5574231a2f9896d5b025e143ca3f
+SHA256sum: e4201c47afc547a979f91a0a1f9b1a889f002610bb168475ea19be4a32f4bf68
 Size: 1444
-Filename: enigma-info_1.0-r20261224-vuuno4kse_vuuno4kse.ipk
+Filename: enigma-info_1.0-r20261226-vuuno4kse_vuuno4kse.ipk
 Source: enigma-info.bb
 Description: enigma.info used by BoxInfo
 OE: enigma-info
@@ -265,12 +267,13 @@ Priority: required
 
 Package: enigma2-dbg
 Version: 1.0+git35126+e42a0ff0+e42a0ffb00-r1
+Recommends: freetype-dbg, fribidi-dbg, giflib-dbg, glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libavahi-client-dbg, libavahi-common-dbg, libcrypto-dbg, libcurl-dbg, libdreamdvd-dbg, libdvbsi++-dbg, libgcc-dbg, libgomp-dbg, libgstpbutils-1.0-dbg, libjpeg-turbo-dbg, libpng-dbg, libpython3-dbg, libsigc++-3-dbg, libssl-dbg, libstdc++-dbg, libtuxtxt-dbg, libudfread-dbg, libwebp-dbg, libxcrypt-dbg, libxml2-dbg, tuxtxt-enigma2-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: OE-Alliance
-MD5Sum: e73493f41d25c897f7fc5bff1b28d148
-SHA256sum: 1f90d2d0a7d31fe8e85bc10f3dd6da917cf69c33bf444b60c199416c9ce11fd3
-Size: 36130
+MD5Sum: 5702502b08eb2db2a29c683e6e8616d3
+SHA256sum: d6719e02b5a51e004d442bcaae40a6f55e9a77b19e216083f0bf0a525d238b21
+Size: 36296
 Filename: enigma2-dbg_1.0+git35126+e42a0ff0+e42a0ffb00-r1_vuuno4kse.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions - Debugging files
@@ -281,13 +284,14 @@ Priority: optional
 
 Package: enigma2-dev
 Version: 1.0+git35126+e42a0ff0+e42a0ffb00-r1
-Recommends: aio-grab-dev, alsa-conf-dev, avahi-dev, curl-dev, dvd+rw-tools-dev, dvdauthor-dev, enigma2 (= 1.0+git35126+e42a0ff0+e42a0ffb00-r1), enigma2-fonts-dev, enigma2-plugin-font-wqy-microhei-dev, enigma2-plugin-skins-metrix-atv-dev, ethtool-dev, font-valis-enigma-dev, freetype-dev, fribidi-dev, genisoimage-dev, giflib-dev, glibc-gconv-cp1250-dev, glibc-gconv-iso8859-15-dev, gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, jpeg-dev, libdreamdvd-dev, libdvbsi++-dev, libmad-dev, libpng-dev, libsigc++-3-dev, libudfread-dev, libxml2-dev, libxmlccwrap-dev, mjpegtools-dev, oe-alliance-branding-dev, openssl-dev, python3-asyncio-dev, python3-codecs-dev, python3-core-dev, python3-crypt-dev, python3-dev, python3-email-dev, python3-fcntl-dev, python3-image-dev, python3-mime-dev, python3-mmap-dev, python3-netclient-dev, python3-netifaces-dev, python3-netserver-dev, python3-pickle-dev, python3-pillow-dev, python3-process-dev, python3-puremagic-dev, python3-pyusb-dev, python3-shell-dev, python3-six-dev, python3-threading-dev, python3-treq-dev, python3-twisted-core-dev, python3-twisted-dev, python3-twisted-web-dev, python3-wifi-dev, python3-xml-dev, python3-youtube-dl-dev, python3-yt-dlp-dev, python3-zopeinterface-dev, replex-dev, streamlink-dev, tuxtxt-enigma2-dev, vuplus-blindscan-dvbc-utils-dev, wireless-tools-dev, wpa-supplicant-dev
+Depends: libsigc++-3-dev
+Recommends: aio-grab-dev, alsa-conf-dev, avahi-dev, curl-dev, dvd+rw-tools-dev, dvdauthor-dev, enigma2 (= 1.0+git35126+e42a0ff0+e42a0ffb00-r1), enigma2-fonts-dev, enigma2-plugin-font-wqy-microhei-dev, enigma2-plugin-skins-metrix-atv-dev, ethtool-dev, font-valis-enigma-dev, freetype-dev, fribidi-dev, genisoimage-dev, giflib-dev, glib-2.0-dev, glibc-dev, glibc-gconv-cp1250-dev, glibc-gconv-iso8859-15-dev, gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, jpeg-dev, libavahi-client-dev, libavahi-common-dev, libcrypto-dev, libcurl-dev, libdreamdvd-dev, libdvbsi++-dev, libgcc-dev, libgomp-dev, libgstpbutils-1.0-dev, libjpeg-turbo-dev, libmad-dev, libpng-dev, libpython3-dev, libsigc++-3-dev, libssl-dev, libstdc++-dev, libtuxtxt-dev, libudfread-dev, libwebp-dev, libxcrypt-dev, libxml2-dev, libxmlccwrap-dev, mjpegtools-dev, oe-alliance-branding-dev, openssl-dev, python3-asyncio-dev, python3-codecs-dev, python3-core-dev, python3-crypt-dev, python3-dev, python3-email-dev, python3-fcntl-dev, python3-image-dev, python3-mime-dev, python3-mmap-dev, python3-netclient-dev, python3-netifaces-dev, python3-netserver-dev, python3-pickle-dev, python3-pillow-dev, python3-process-dev, python3-puremagic-dev, python3-pyusb-dev, python3-shell-dev, python3-six-dev, python3-threading-dev, python3-treq-dev, python3-twisted-core-dev, python3-twisted-dev, python3-twisted-web-dev, python3-wifi-dev, python3-xml-dev, python3-youtube-dl-dev, python3-yt-dlp-dev, python3-zopeinterface-dev, replex-dev, streamlink-dev, tuxtxt-enigma2-dev, vuplus-blindscan-dvbc-utils-dev, wireless-tools-dev, wpa-supplicant-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: OE-Alliance
-MD5Sum: c7cf2d6dd33a5b2c8733885545747e97
-SHA256sum: f5753403eab9fcaf6dc44705d757ddc57afddd301639021f594d1241566717c6
-Size: 195742
+MD5Sum: 3c410817563a28a52f283f08f96597e2
+SHA256sum: f4f0a07ad2debb6a4d8991ef9208fec7db082a075a92b4cddf681f462f2ec4bb
+Size: 195824
 Filename: enigma2-dev_1.0+git35126+e42a0ff0+e42a0ffb00-r1_vuuno4kse.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions - Development files
@@ -1539,13 +1543,13 @@ Priority: optional
 
 Package: enigma2-plugin-extensions-socketmmi
 Version: 1.0+git35126+e42a0ff0+e42a0ffb00-r1
-Depends: enigma2
+Depends: enigma2, libc6 (>= 2.42+git0+e34453cd6a), libgcc1 (>= 15.2.0), libstdc++6 (>= 15.2.0), libudfread3 (>= 1.2.0+git126+139a2190+139a219452), libxml2 (>= 2.14.6)
 Section: base
 Architecture: vuuno4kse
 Maintainer: OE-Alliance
-MD5Sum: cae1e18f6d29c1d1f265d39c0fa660d7
-SHA256sum: e3bc9c241cf3eedd8ff0906457b9cafbb4b98b04a2c85c3afb2b6610a975289d
-Size: 13630
+MD5Sum: 49bc19c3cdbc907ec7fa8954bd971380
+SHA256sum: cf236f447fb5196df310b04b65d784dc16924c6f15819b38b43fea9dc99b2124
+Size: 13718
 Filename: enigma2-plugin-extensions-socketmmi_1.0+git35126+e42a0ff0+e42a0ffb00-r1_vuuno4kse.ipk
 Source: enigma2.bb
 Description: extensions-socketmmi
@@ -2287,12 +2291,13 @@ Priority: optional
 Package: enigma2-plugin-systemplugins-vps-dbg
 Version: 1.0+git35126+e42a0ff0+e42a0ffb00-r1
 Depends: enigma2
+Recommends: freetype-dbg, fribidi-dbg, giflib-dbg, glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libavahi-client-dbg, libavahi-common-dbg, libcrypto-dbg, libcurl-dbg, libdreamdvd-dbg, libdvbsi++-dbg, libgcc-dbg, libgomp-dbg, libgstpbutils-1.0-dbg, libjpeg-turbo-dbg, libpng-dbg, libpython3-dbg, libsigc++-3-dbg, libssl-dbg, libstdc++-dbg, libtuxtxt-dbg, libudfread-dbg, libwebp-dbg, libxcrypt-dbg, libxml2-dbg, tuxtxt-enigma2-dbg
 Section: base
 Architecture: vuuno4kse
 Maintainer: OE-Alliance
-MD5Sum: 28b0811457eb01d7f463bb8cb8f9f985
-SHA256sum: f7e684d304dc610646d4a3b9f559fef071fd3160c7590fcbd27559752695dc86
-Size: 19170668
+MD5Sum: 0b7f88d6c8d4971481cb6c5de4295b85
+SHA256sum: 4ed86543bccca6551e8c65bf94dba9683256b7782a4d822c17ee68634c91e466
+Size: 19170838
 Filename: enigma2-plugin-systemplugins-vps-dbg_1.0+git35126+e42a0ff0+e42a0ffb00-r1_vuuno4kse.ipk
 Source: enigma2.bb
 Description: systemplugins-vps (debug)
@@ -2320,13 +2325,13 @@ Priority: optional
 
 Package: enigma2-plugin-systemplugins-vps
 Version: 1.0+git35126+e42a0ff0+e42a0ffb00-r1
-Depends: enigma2
+Depends: enigma2, libc6 (>= 2.42+git0+e34453cd6a), libgcc1 (>= 15.2.0), libstdc++6 (>= 15.2.0)
 Section: base
 Architecture: vuuno4kse
 Maintainer: OE-Alliance
-MD5Sum: e94a9a8dbcddeb67871e8fc56824d0aa
-SHA256sum: 4aebbf084629d1d855fd71ec1b1286e7b776a52bd26cf69304dae2b1d877d97f
-Size: 87190
+MD5Sum: 605c972d09287e0f5e75ee47a5b6b849
+SHA256sum: 4628e1517da05e5e00c454f42ff436256cc529f239891acb7b38a73f96096880
+Size: 87242
 Filename: enigma2-plugin-systemplugins-vps_1.0+git35126+e42a0ff0+e42a0ffb00-r1_vuuno4kse.ipk
 Source: enigma2.bb
 Description: systemplugins-vps
@@ -2420,14 +2425,14 @@ Priority: optional
 
 Package: enigma2
 Version: 1.0+git35126+e42a0ff0+e42a0ffb00-r1
-Depends: alsa-conf, enigma2-fonts, enigma2-plugin-font-wqy-microhei, enigma2-plugin-skins-metrix-atv, ethtool, font-valis-enigma, glibc-gconv-cp1250, glibc-gconv-iso8859-15, libdreamdvd, libudfread, oe-alliance-branding, python3-asyncio, python3-codecs, python3-core, python3-crypt, python3-email, python3-fcntl, python3-image, python3-mime, python3-mmap, python3-netclient, python3-netifaces, python3-netserver, python3-pickle, python3-pillow, python3-process, python3-pyusb, python3-shell, python3-six, python3-threading, python3-treq, python3-twisted-core, python3-twisted-web, python3-xml, python3-zopeinterface, vuplus-blindscan-dvbc-utils
+Depends: alsa-conf, enigma2-fonts, enigma2-plugin-font-wqy-microhei, enigma2-plugin-skins-metrix-atv, ethtool, font-valis-enigma, glibc-gconv-cp1250, glibc-gconv-iso8859-15, gstreamer1.0 (>= 1.28.4), libavahi-client3 (>= 0.8), libavahi-common3 (>= 0.8), libc6 (>= 2.42+git0+e34453cd6a), libcrypt2 (>= 4.4.38), libcrypto3 (>= 3.6.0), libcurl4 (>= 8.16.0), libdreamdvd0 (>= 1.1+git222+9536f500+9536f50ffe), libdvbsi++1 (>= 0.3.9+git130+f3c40ea0+f3c40ea6da), libfreetype6 (>= 2.13.3), libfribidi0 (>= 1.0.16), libgcc1 (>= 15.2.0), libgif7 (>= 5.2.2), libglib-2.0-0 (>= 2.86.0), libgomp1 (>= 15.2.0), libgstpbutils-1.0-0 (>= 1.28.4), libjpeg62 (>= 3.1.2), libpng16-16 (>= 1.6.50), libpython3.13-1.0 (>= 3.13.12), libsigc-3.0-0 (>= 3.6.0), libssl3 (>= 3.6.0), libstdc++6 (>= 15.2.0), libtuxtxt0 (>= 2.0+git93+62793290+6279329f89), libtuxtxt32bpp0 (>= 2.0+git93+62793290+6279329f89), libudfread3 (>= 1.2.0+git126+139a2190+139a219452), libwebp (>= 1.6.0), libxml2 (>= 2.14.6), oe-alliance-branding, python3-asyncio, python3-codecs, python3-core, python3-crypt, python3-email, python3-fcntl, python3-image, python3-mime, python3-mmap, python3-netclient, python3-netifaces, python3-netserver, python3-pickle, python3-pillow, python3-process, python3-pyusb, python3-shell, python3-six, python3-threading, python3-treq, python3-twisted-core, python3-twisted-web, python3-xml, python3-zopeinterface, vuplus-blindscan-dvbc-utils
 Recommends: glib-networking, glibc-gconv-utf-16, gstreamer1.0-plugin-subsink, gstreamer1.0-plugins-bad-autoconvert, gstreamer1.0-plugins-bad-dash, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-hls, gstreamer1.0-plugins-bad-mpegpsdemux, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-opusparse, gstreamer1.0-plugins-bad-rtmp, gstreamer1.0-plugins-bad-smoothstreaming, gstreamer1.0-plugins-bad-subenc, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base-alsa, gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audiorate, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-ivorbisdec, gstreamer1.0-plugins-base-ogg, gstreamer1.0-plugins-base-opus, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-rawparse, gstreamer1.0-plugins-base-subparse, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-vorbis, gstreamer1.0-plugins-good-amrnb, gstreamer1.0-plugins-good-amrwbdec, gstreamer1.0-plugins-good-apetag, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-flv, gstreamer1.0-plugins-good-icydemux, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-rtp, gstreamer1.0-plugins-good-rtpmanager, gstreamer1.0-plugins-good-rtsp, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-udp, gstreamer1.0-plugins-good-wavpack, gstreamer1.0-plugins-good-wavparse, gstreamer1.0-plugins-ugly-asf, gstreamer1.0-plugins-ugly-cdio, gstreamer1.0-plugins-ugly-dvdsub, libdvdcss, shellinabox
 Section: base
 Architecture: vuuno4kse
 Maintainer: OE-Alliance
-MD5Sum: e4e90194d5187c362c8796630c9eb009
-SHA256sum: 593d8c9c1f70c77212ecc286797751d7915b67d168c974d0a5797c141bf58764
-Size: 4026666
+MD5Sum: e702047552226287203126539321d5fa
+SHA256sum: bdca8fdbcfb2ac561979bd15fb6b5fdc381d64774008fd7c1ec36a0e4c586d7e
+Size: 4026984
 Filename: enigma2_1.0+git35126+e42a0ff0+e42a0ffb00-r1_vuuno4kse.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions
@@ -2438,12 +2443,13 @@ Priority: optional
 
 Package: gstreamer1.0-plugin-dvbmediasink-dbg
 Version: 1.0+git258+dddfae40+dddfae4b3d-r0
+Recommends: glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libdca-dbg, libgstaudio-1.0-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: be5e013b5cb8f5538a80d78c255e679c
-SHA256sum: c6002e56f6f41313238ab8415886b25f69ace02eaaf7d09cc54ed6b7fc3766bf
-Size: 134848
+MD5Sum: e09e986c3e8ab2f8e8b7407cf637d3dc
+SHA256sum: 9f339248846f3f8e8a8e0b43d4f19dcf5d3b9dc08ec0c5e9bf1c066195b42e63
+Size: 134886
 Filename: gstreamer1.0-plugin-dvbmediasink-dbg_1.0+git258+dddfae40+dddfae4b3d-r0_vuuno4kse.ipk
 Source: gstreamer1.0-plugin-dvbmediasink.bb
 Description: gstreamer1.0-plugin-dvbmediasink version 1.0+git-r0 - Debugging files
@@ -2454,13 +2460,13 @@ Priority: optional
 
 Package: gstreamer1.0-plugin-dvbmediasink-dev
 Version: 1.0+git258+dddfae40+dddfae4b3d-r0
-Recommends: gstreamer1.0-dev, gstreamer1.0-plugin-dvbmediasink (= 1.0+git258+dddfae40+dddfae4b3d-r0), gstreamer1.0-plugins-base-dev, libdca-dev
+Recommends: glib-2.0-dev, glibc-dev, gstreamer1.0-dev, gstreamer1.0-plugin-dvbmediasink (= 1.0+git258+dddfae40+dddfae4b3d-r0), gstreamer1.0-plugins-base-dev, libdca-dev, libgstaudio-1.0-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 2b8086dce8488f667bccf650d544c3e2
-SHA256sum: caf725af53667243910d26eb2cbc83d808139cd230b6d6d74823ae3aa567600f
-Size: 678
+MD5Sum: 1c2bfa77c9e68cd3f41a69646766179f
+SHA256sum: 5ee3bae1bde53e72e2969905d760ec5b368801d4c08686abce71f0e04861fd1f
+Size: 700
 Filename: gstreamer1.0-plugin-dvbmediasink-dev_1.0+git258+dddfae40+dddfae4b3d-r0_vuuno4kse.ipk
 Source: gstreamer1.0-plugin-dvbmediasink.bb
 Description: gstreamer1.0-plugin-dvbmediasink version 1.0+git-r0 - Development files
@@ -2488,12 +2494,13 @@ Priority: optional
 
 Package: gstreamer1.0-plugin-dvbmediasink
 Version: 1.0+git258+dddfae40+dddfae4b3d-r0
+Depends: gstreamer1.0 (>= 1.28.4), libc6 (>= 2.42+git0+e34453cd6a), libdca (>= 0.0.7+git111+95c4bd80+95c4bd8bae), libglib-2.0-0 (>= 2.86.0), libgstaudio-1.0-0 (>= 1.28.4)
 Section: multimedia
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 694d12c838de33b51e9ae17305794655
-SHA256sum: 466d38006de864173c522f0ccd3220059a5bc25b1e4748728244b1081f02d0e1
-Size: 43708
+MD5Sum: b69c28687ed0593874dbf72447a8980d
+SHA256sum: d1ec762ccfeb4c211319fe54bdf4709a6e6f060e91ef43174202831efd10b40c
+Size: 43798
 Filename: gstreamer1.0-plugin-dvbmediasink_1.0+git258+dddfae40+dddfae4b3d-r0_vuuno4kse.ipk
 Source: gstreamer1.0-plugin-dvbmediasink.bb
 Description: gstreamer1.0-plugin-dvbmediasink version 1.0+git-r0
@@ -2504,12 +2511,13 @@ Priority: optional
 
 Package: gstreamer1.0-plugin-subsink-dbg
 Version: 1.0+git14+df8f46c0+df8f46cfa5-r0
+Recommends: glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: d05be2fa28bc66a15c5702121a3de341
-SHA256sum: 7abbdbf10ec22ac48ced6797d85a301260dda25bb207112322db30a405b12806
-Size: 31734
+MD5Sum: 30e710141b79c75c85c92f006c78ecbe
+SHA256sum: 634ece2eaf584ec60aeffef311117160a39ec089cdfe8e64def8a575f596be59
+Size: 31760
 Filename: gstreamer1.0-plugin-subsink-dbg_1.0+git14+df8f46c0+df8f46cfa5-r0_vuuno4kse.ipk
 Source: gstreamer1.0-plugin-subsink.bb
 Description: gstreamer1.0-plugin-subsink version 1.0+git-r0 - Debugging files
@@ -2520,13 +2528,13 @@ Priority: optional
 
 Package: gstreamer1.0-plugin-subsink-dev
 Version: 1.0+git14+df8f46c0+df8f46cfa5-r0
-Recommends: gstreamer1.0-dev, gstreamer1.0-plugin-subsink (= 1.0+git14+df8f46c0+df8f46cfa5-r0), gstreamer1.0-plugins-base-dev
+Recommends: glib-2.0-dev, glibc-dev, gstreamer1.0-dev, gstreamer1.0-plugin-subsink (= 1.0+git14+df8f46c0+df8f46cfa5-r0), gstreamer1.0-plugins-base-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: ba9d2972646799a373c6388947e97cec
-SHA256sum: b0ff4a46eb2f909744fbcc3c008f2a6295bf5695c157fd50f09185d5b169464d
-Size: 668
+MD5Sum: 21ca1f8af31e899d37fac1e4d9ad7565
+SHA256sum: f70b4f027373d768b2886cd88541e4f7bc3cfbc988b94bd24b8811cadf84d6a7
+Size: 682
 Filename: gstreamer1.0-plugin-subsink-dev_1.0+git14+df8f46c0+df8f46cfa5-r0_vuuno4kse.ipk
 Source: gstreamer1.0-plugin-subsink.bb
 Description: gstreamer1.0-plugin-subsink version 1.0+git-r0 - Development files
@@ -2554,12 +2562,13 @@ Priority: optional
 
 Package: gstreamer1.0-plugin-subsink
 Version: 1.0+git14+df8f46c0+df8f46cfa5-r0
+Depends: gstreamer1.0 (>= 1.28.4), libc6 (>= 2.42+git0+e34453cd6a), libglib-2.0-0 (>= 2.86.0)
 Section: multimedia
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 75f1a4f2791c0da46f37a80608660848
-SHA256sum: a4496e5159f6534434fcb8372219a5d98f858e72e4e8f9cc27da23a172e324f8
-Size: 7784
+MD5Sum: 394773ff8a92ecd6014f0dd5bbd0661e
+SHA256sum: 81bcd84c10c72adb34c632f23c20342e41d8420e0eb139b1826e4d2624305b04
+Size: 7844
 Filename: gstreamer1.0-plugin-subsink_1.0+git14+df8f46c0+df8f46cfa5-r0_vuuno4kse.ipk
 Source: gstreamer1.0-plugin-subsink.bb
 Description: gstreamer1.0-plugin-subsink version 1.0+git-r0
@@ -12775,13 +12784,13 @@ Priority: required
 
 Package: libcap-bin
 Version: 2.76-r0
-Depends: libcap (>= 2.76)
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libcap (>= 2.76)
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 59be7f871ec9226a1f0baa7b4161275e
-SHA256sum: d8bcfb726507460653f1a119960b686eb579c1fa8097753182e4dacea894d8cf
-Size: 24108
+MD5Sum: 8792eb78febd5e32b7e701ead8b2052c
+SHA256sum: 8d138920ff916e34ac76aa0538c18d76f812f5cca5103c2b57ead5a6ce2f1908
+Size: 24130
 Filename: libcap-bin_2.76-r0_vuuno4kse.ipk
 Source: libcap_2.76.bb
 Description: Library for getting/setting POSIX.1e capabilities
@@ -12792,12 +12801,13 @@ Priority: optional
 
 Package: libcap-dbg
 Version: 2.76-r0
+Recommends: glibc-dbg, libpam-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: b693a46766a4a34ccee0c1c3172d5861
-SHA256sum: 5d8872aa08998af4d554a9a3affcf50ee60d5eddf48d5f6057156c361e37ed75
-Size: 98022
+MD5Sum: 00a941a7e900c3d5d2117fa96353d449
+SHA256sum: 7c115950f4564fe854a1f8a4a0040489d798ba06c7cdda69c83676a993134aac
+Size: 98040
 Filename: libcap-dbg_2.76-r0_vuuno4kse.ipk
 Source: libcap_2.76.bb
 Description: Library for getting/setting POSIX.1e capabilities - Debugging files
@@ -12808,13 +12818,13 @@ Priority: optional
 
 Package: libcap-dev
 Version: 2.76-r0
-Recommends: libcap (= 2.76-r0), libpam-dev
+Recommends: glibc-dev, libcap (= 2.76-r0), libpam-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: de340af9cc5bc4d35fc8539c94638584
-SHA256sum: 0bf25ee94ee015b0a11f3d59cb65dc334173c0281d82be3148c11729bfa469e0
-Size: 5952
+MD5Sum: b7c57f53a7a48dd3c9592c9c4caeaf36
+SHA256sum: 5aa273a5c00622c8619c0513de6f4b8ca79cdb8d908c74e16163b4a18411fbe3
+Size: 5958
 Filename: libcap-dev_2.76-r0_vuuno4kse.ipk
 Source: libcap_2.76.bb
 Description: Library for getting/setting POSIX.1e capabilities - Development files
@@ -12858,12 +12868,13 @@ Priority: optional
 
 Package: libcap
 Version: 2.76-r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libpam (>= 1.7.1)
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: ae81387306ac6310c1e2ee7e9df1d3da
-SHA256sum: 064d5c7f730d33dea23212b72f7f565ead20c2e76360aa5e32a688f28685ff47
-Size: 23116
+MD5Sum: 6eb32228562fb552f37476cce74d1b1c
+SHA256sum: f0bac9d153544de0e6bb12d0d2bd92ee9d0c70f9a0dd5fa60ab60f26efd8aad3
+Size: 23154
 Filename: libcap_2.76-r0_vuuno4kse.ipk
 Source: libcap_2.76.bb
 Description: Library for getting/setting POSIX.1e capabilities
@@ -12874,14 +12885,15 @@ Priority: optional
 
 Package: libcrypto1.0.2
 Version: 1.0.2u-r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Provides: libcrypto1.0.2, libcrypto10
 Recommends: openssl10-conf
 Section: libs/network
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 1bbb83de730a2b09fe83ee57d5b9b9bf
-SHA256sum: b62caad77ade9834462f638b952914a143009be58f2815ab7d443b58b6d9e217
-Size: 627236
+MD5Sum: 4de31998193be3891bea7bc387b00a14
+SHA256sum: aa10b629b61d0f3cb36709cf4e9b3d204b551b9841a2f445a6b065b3141ceeba
+Size: 627268
 Filename: libcrypto1.0.2_1.0.2u-r0_vuuno4kse.ipk
 Source: openssl10_1.0.2u.bb
 Description: Secure Socket Layer
@@ -12892,14 +12904,15 @@ Priority: optional
 
 Package: libcrypto3
 Version: 3.6.0-r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Provides: libcrypto
 Recommends: openssl-conf, openssl-ossl-module-legacy
 Section: libs/network
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: adc4d11026808fc25e19b4f26ce0c90b
-SHA256sum: 1f6c7efa92fadf1b7c39fb7c7e073e1d117ef409f9f24121e5f26e2d6bfeb6a3
-Size: 1600078
+MD5Sum: b4351aaafd7255632ce28fb50d785320
+SHA256sum: 6f5ab7b0d3165b35a48f6776e4a30eb38d39e606bab53ce2f8131001b89857be
+Size: 1600108
 Filename: libcrypto3_3.6.0-r0_vuuno4kse.ipk
 Source: openssl_3.5.4.bb
 Description: Secure Socket Layer
@@ -12910,14 +12923,14 @@ Priority: optional
 
 Package: libssl1.0.2
 Version: 1.0.2u-r0
-Depends: libcrypto1.0.2 (>= 1.0.2u)
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libcrypto1.0.2 (>= 1.0.2u)
 Provides: libssl1.0.2, libssl10
 Section: libs/network
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: eae72fe68f8077854504f33419ac808c
-SHA256sum: 2bda316bc306d439c384a0c2790749fd0fed4ed12b6eaae003574ff8a99a0e02
-Size: 140772
+MD5Sum: 0be7eedea4b05c968ec7cc4be7d19ed4
+SHA256sum: 83d9f522b37cd1751a22a3cbae7a3f1a90590a9398235cabbe974954d7a16a0e
+Size: 140798
 Filename: libssl1.0.2_1.0.2u-r0_vuuno4kse.ipk
 Source: openssl10_1.0.2u.bb
 Description: Secure Socket Layer
@@ -12928,14 +12941,14 @@ Priority: optional
 
 Package: libssl3
 Version: 3.6.0-r0
-Depends: libcrypto3 (>= 3.6.0)
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libcrypto3 (>= 3.6.0)
 Provides: libssl
 Section: libs/network
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 6509d83e12bda7370401ab2cee706a01
-SHA256sum: c38ce1d8ab751c3a30ac65bf2f9315108e2c2bfeb81f2cdda3901e299fb20369
-Size: 366424
+MD5Sum: 8111c062a9b64bbbc63f0fb999493de2
+SHA256sum: afd44b86b302376821128d6cf10b6f0a9297d4707f8946a239661805c971605f
+Size: 366446
 Filename: libssl3_3.6.0-r0_vuuno4kse.ipk
 Source: openssl_3.5.4.bb
 Description: Secure Socket Layer
@@ -12946,12 +12959,13 @@ Priority: optional
 
 Package: libtuxtxt-dbg
 Version: 2.0+git93+62793290+6279329f89-r0
+Recommends: freetype-dbg, glibc-dbg, zlib-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 2e302a6e831a9d631f58a3ba7d012d9c
-SHA256sum: e541f60996c9e3a4fbb3afc71cf6bb53d5703e58686ade6c742b785547305453
-Size: 82302
+MD5Sum: 3ce26a1f701794a4b4f99f3ede61b2e2
+SHA256sum: 9bdbf940252d6b0351e919dd2a3ec08dfd9a4a0a9da2bd6a0174f8a04ec3d5bf
+Size: 82330
 Filename: libtuxtxt-dbg_2.0+git93+62793290+6279329f89-r0_vuuno4kse.ipk
 Source: libtuxtxt.bb
 Description: tuxbox libtuxtxt - Debugging files
@@ -12962,13 +12976,13 @@ Priority: optional
 
 Package: libtuxtxt-dev
 Version: 2.0+git93+62793290+6279329f89-r0
-Recommends: freetype-dev, libpng-dev, libtuxtxt0 (= 2.0+git93+62793290+6279329f89-r0)
+Recommends: freetype-dev, glibc-dev, libpng-dev, libtuxtxt0 (= 2.0+git93+62793290+6279329f89-r0), zlib-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: c98e95095687b6daf898508d3bb9daf8
-SHA256sum: 330972fc94c1c03ec874d7ea60e1a1af08d9f9b76cf57522552356d7785fc2da
-Size: 56784
+MD5Sum: 562fd8eb1ffc3757f0d4b415afe530ef
+SHA256sum: 8c063b9fa11ce0053c6b4b4d11fd9a572b448b87fa29bc62b62f054e9b8ab8c2
+Size: 56794
 Filename: libtuxtxt-dev_2.0+git93+62793290+6279329f89-r0_vuuno4kse.ipk
 Source: libtuxtxt.bb
 Description: tuxbox libtuxtxt - Development files
@@ -12979,13 +12993,14 @@ Priority: optional
 
 Package: libtuxtxt0
 Version: 2.0+git93+62793290+6279329f89-r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libfreetype6 (>= 2.13.3), libz1 (>= 1.3.1)
 Provides: libtuxtxt
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 3d2e3752c01a81a1717d6716b49f0dc0
-SHA256sum: 1603f2df52324498c75136c719a42034e23f14704657a0b117c07c5b3cf99558
-Size: 45086
+MD5Sum: 0dc609a910362b61af9c0d3b55c50a0b
+SHA256sum: 3ba478f020bcebc8840a5d3d18dc19e799a3c1a6f3c543b7b3507e1d57b8e291
+Size: 45144
 Filename: libtuxtxt0_2.0+git93+62793290+6279329f89-r0_vuuno4kse.ipk
 Source: libtuxtxt.bb
 Description: tuxbox libtuxtxt
@@ -12997,12 +13012,13 @@ Priority: optional
 Package: libtuxtxt32bpp-dbg
 Version: 2.0+git93+62793290+6279329f89-r0
 Provides: tuxtxt-enigma2-dbg
+Recommends: freetype-dbg, glibc-dbg, libtuxtxt-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 8fd641516a6f0f0ba1004b10ae4cc90f
-SHA256sum: 656c8027dcff9a8481002d504386b919a87c4a25628a8a9dbe72f29eb5b8e8cb
-Size: 33612
+MD5Sum: 2572e25058ce732d32c083bb3b431ec0
+SHA256sum: 38fd3907e1ee25bbb75ff284375917bef0ca5367698f9d4ded3f0dc3c3b7c272
+Size: 33640
 Filename: libtuxtxt32bpp-dbg_2.0+git93+62793290+6279329f89-r0_vuuno4kse.ipk
 Source: tuxtxt-enigma2.bb
 Description: tuxbox tuxtxt for 32bit framebuffer - Debugging files
@@ -13014,13 +13030,13 @@ Priority: optional
 Package: libtuxtxt32bpp-dev
 Version: 2.0+git93+62793290+6279329f89-r0
 Provides: tuxtxt-enigma2-dev
-Recommends: freetype-dev, libtuxtxt-dev, libtuxtxt32bpp0 (= 2.0+git93+62793290+6279329f89-r0)
+Recommends: freetype-dev, glibc-dev, libtuxtxt-dev, libtuxtxt32bpp0 (= 2.0+git93+62793290+6279329f89-r0)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 9d08b02edf54fff24d44f4b30e903d43
-SHA256sum: 0aa4a78c2165beb86b3530fc243ccf64e366440aa272309eefaf691dd651104d
-Size: 796
+MD5Sum: 9ebc446b08f88b81d3c29345e7686e53
+SHA256sum: 1e6fef7acf50032bf3e7ccc059b2c4fd373757972e9d6695b27175f18eed1126
+Size: 802
 Filename: libtuxtxt32bpp-dev_2.0+git93+62793290+6279329f89-r0_vuuno4kse.ipk
 Source: tuxtxt-enigma2.bb
 Description: tuxbox tuxtxt for 32bit framebuffer - Development files
@@ -13048,13 +13064,14 @@ Priority: optional
 
 Package: libtuxtxt32bpp0
 Version: 2.0+git93+62793290+6279329f89-r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libfreetype6 (>= 2.13.3), libtuxtxt0 (>= 2.0+git93+62793290+6279329f89)
 Provides: tuxtxt-enigma2
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 066d1df9d79c9c56345350409b3701d5
-SHA256sum: cc4f5d49e52c0e4e167c22b75fe4b72c1f4c06c2ad96a69cefb770324342337b
-Size: 96836
+MD5Sum: ea50e14f32db5462a420d221d97e4b89
+SHA256sum: f65d19f4a820cd39e5c051d99a5cc038cf32ac304626a185046278dd61772d14
+Size: 96892
 Filename: libtuxtxt32bpp0_2.0+git93+62793290+6279329f89-r0_vuuno4kse.ipk
 Source: tuxtxt-enigma2.bb
 Description: tuxbox tuxtxt for 32bit framebuffer
@@ -13065,13 +13082,14 @@ Priority: optional
 
 Package: libusb-1.0-0
 Version: 1.0.29-r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Provides: libusb1
 Section: libs
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 1472842f8d71eb52125557ef8e1fe9e8
-SHA256sum: a7c8da982fd63a5c6e8026ef54fca58af64be1ada337b1830fa9720d5f805d9d
-Size: 48020
+MD5Sum: 4528acd58af066a0ec8a12728f64156d
+SHA256sum: aa6af7ce52a0f77164b52dfb078f5a370f215e61737a1cbbd0edbded0167aa7f
+Size: 48048
 Filename: libusb-1.0-0_1.0.29-r0_vuuno4kse.ipk
 Source: libusb1_1.0.29.bb
 Description: Userspace library to access USB (version 1.0)
@@ -13083,12 +13101,13 @@ Priority: optional
 Package: libusb-1.0-dbg
 Version: 1.0.29-r0
 Provides: libusb1-dbg
+Recommends: glibc-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: e215d9387d76aa04e680742429e16dae
-SHA256sum: 5e3d3d55c7163ee5eb8b9a9091c10d00faee9b79593ef1193382f27c26e1d357
-Size: 132690
+MD5Sum: 52291d870041db5dc718f2708ca4659b
+SHA256sum: 2e7f6312f25095d2f81d742c96410a5b053ba14a5a0832aa827de736f1d69f1c
+Size: 132704
 Filename: libusb-1.0-dbg_1.0.29-r0_vuuno4kse.ipk
 Source: libusb1_1.0.29.bb
 Description: Userspace library to access USB (version 1.0) - Debugging files
@@ -13100,13 +13119,13 @@ Priority: optional
 Package: libusb-1.0-dev
 Version: 1.0.29-r0
 Provides: libusb1-dev
-Recommends: libusb-1.0-0 (= 1.0.29-r0)
+Recommends: glibc-dev, libusb-1.0-0 (= 1.0.29-r0)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: f1a62f160d5e416d8d7dcca98a817439
-SHA256sum: 898b19ccae00c96731417891928a54e4bfeb612f292a860cf4f4a9391f6067df
-Size: 22444
+MD5Sum: d823c89718f63e5a968eb5f1d86a3eee
+SHA256sum: eb8caf3503c88b88e39bb45554ac2287edd6843e59dc2b4d36779c73595fe3ba
+Size: 22452
 Filename: libusb-1.0-dev_1.0.29-r0_vuuno4kse.ipk
 Source: libusb1_1.0.29.bb
 Description: Userspace library to access USB (version 1.0) - Development files
@@ -13367,65 +13386,67 @@ License: MIT
 Priority: optional
 
 Package: oe-alliance-branding-dbg
-Version: 1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse
+Version: 1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse
+Recommends: glibc-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: oe-alliance team
-MD5Sum: a47ca4841d488198178c807bb478eb06
-SHA256sum: f9730f3ac13ecbe8127ca54c07ab3d860518bc8698dfbb633f0269b8a19cec7f
-Size: 95426
-Filename: oe-alliance-branding-dbg_1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse_vuuno4kse.ipk
+MD5Sum: f14e750783aa9be3a1e3ff756df066af
+SHA256sum: 4f9981a17dc8486bbbfd6f2f67776a53f0f56234382c4893e14a638570a97324
+Size: 95446
+Filename: oe-alliance-branding-dbg_1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse_vuuno4kse.ipk
 Source: oe-alliance-branding.bb
-Description: oe-alliance-branding version 1.0+git-r20261224-vuuno4kse - Debugging files
+Description: oe-alliance-branding version 1.0+git-r20261225-vuuno4kse - Debugging files
 OE: oe-alliance-branding
 HomePage: https://github.com/mizouh1984/mizos-enigma2
 License: GPL-2.0-or-later
 Priority: optional
 
 Package: oe-alliance-branding-dev
-Version: 1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse
-Recommends: oe-alliance-branding (= 1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse), python3-dev
+Version: 1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse
+Recommends: glibc-dev, oe-alliance-branding (= 1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse), python3-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: oe-alliance team
-MD5Sum: 054779eece108a3be777e7b6ac6d7c2b
-SHA256sum: 0dfb37845f9ff9488a2cef5b800fb97b4673503711bb993e804c146fc50a8c03
-Size: 674
-Filename: oe-alliance-branding-dev_1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse_vuuno4kse.ipk
+MD5Sum: c1a815b87dae094d1433539d93896002
+SHA256sum: bdd61de1644142f826df665cb7db787dad98bb273fd2f01a6e1d92acfbe29b71
+Size: 682
+Filename: oe-alliance-branding-dev_1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse_vuuno4kse.ipk
 Source: oe-alliance-branding.bb
-Description: oe-alliance-branding version 1.0+git-r20261224-vuuno4kse - Development files
+Description: oe-alliance-branding version 1.0+git-r20261225-vuuno4kse - Development files
 OE: oe-alliance-branding
 HomePage: https://github.com/mizouh1984/mizos-enigma2
 License: GPL-2.0-or-later
 Priority: optional
 
 Package: oe-alliance-branding-src
-Version: 1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse
+Version: 1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse
 Section: devel
 Architecture: vuuno4kse
 Maintainer: oe-alliance team
-MD5Sum: c86a04a31d35ac59fe858e3c345f02ce
-SHA256sum: e6c33f9512f11c31b694b7b174c36e41311f7e0fd7342a25f3302610f7d1006e
+MD5Sum: 438d7e047ea99bc47a3ce875f420a91f
+SHA256sum: 536d54ecd1861d2386ebfa3b9ff3aade30ea00256531dbe057200cab4e221ee5
 Size: 4434
-Filename: oe-alliance-branding-src_1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse_vuuno4kse.ipk
+Filename: oe-alliance-branding-src_1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse_vuuno4kse.ipk
 Source: oe-alliance-branding.bb
-Description: oe-alliance-branding version 1.0+git-r20261224-vuuno4kse - Source files
+Description: oe-alliance-branding version 1.0+git-r20261225-vuuno4kse - Source files
 OE: oe-alliance-branding
 HomePage: https://github.com/mizouh1984/mizos-enigma2
 License: GPL-2.0-or-later
 Priority: optional
 
 Package: oe-alliance-branding
-Version: 1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse
+Version: 1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Section: base
 Architecture: vuuno4kse
 Maintainer: oe-alliance team
-MD5Sum: 3d83f2cc48d1fb834cd87bd197f263c3
-SHA256sum: 06895f03557de7f47348234e13d5580c34f77de0b657494e6536804da5971540
-Size: 228224
-Filename: oe-alliance-branding_1.0+git1176+c9a9bd90+c9a9bd9014-r20261224-vuuno4kse_vuuno4kse.ipk
+MD5Sum: f17499960ca091cb7e29a1ac4f23e04c
+SHA256sum: b217e292130a62ac5f489765625c6901651ae708b5de2f9cadda000585207704
+Size: 228256
+Filename: oe-alliance-branding_1.0+git1176+c9a9bd90+c9a9bd9014-r20261225-vuuno4kse_vuuno4kse.ipk
 Source: oe-alliance-branding.bb
-Description: oe-alliance-branding version 1.0+git-r20261224-vuuno4kse
+Description: oe-alliance-branding version 1.0+git-r20261225-vuuno4kse
 OE: oe-alliance-branding
 HomePage: https://github.com/mizouh1984/mizos-enigma2
 License: GPL-2.0-or-later
@@ -13836,14 +13857,14 @@ License: MIT
 Priority: optional
 
 Package: openatv-version-info
-Version: 1.0-20261224
+Version: 1.0-20261226
 Section: base
 Architecture: vuuno4kse
 Maintainer: OpenATV
-MD5Sum: 19209ed7ebe4286177feb6a50874470d
-SHA256sum: a3029f9bbc4e0b9b4c239142a7b5386f2b94fc8a9e71e7a446be10eb6655f48a
+MD5Sum: e62cea9f739af5d863109bf5f31db905
+SHA256sum: 8d8b0e867e59b81e525774404d1f782be87443dfe7414d00d6da56fc3390f574
 Size: 1142
-Filename: openatv-version-info_1.0-20261224_vuuno4kse.ipk
+Filename: openatv-version-info_1.0-20261226_vuuno4kse.ipk
 Source: openatv-version-info.bb
 Description: OpenATV version info
 OE: openatv-version-info
@@ -13853,13 +13874,13 @@ Priority: required
 
 Package: openssl-bin
 Version: 3.6.0-r0
-Depends: libcrypto3 (>= 3.6.0), libssl3 (>= 3.6.0), openssl-conf
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libcrypto3 (>= 3.6.0), libssl3 (>= 3.6.0), openssl-conf
 Section: libs/network
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: ec72344ea28fd1e2dbb60ed9c581d183
-SHA256sum: 27aa2154db8de4099451610d41d6fab980e1f385ff278f975c86f4a95cc15c7e
-Size: 321738
+MD5Sum: ef2ec99c0e81523f5c9502f27a08e7ca
+SHA256sum: 29c5d00dbed11afbf23757df1e32e428aecc89270c0ff7e30a324ef434ae030d
+Size: 321758
 Filename: openssl-bin_3.6.0-r0_vuuno4kse.ipk
 Source: openssl_3.5.4.bb
 Description: Secure Socket Layer
@@ -13886,13 +13907,13 @@ Priority: optional
 
 Package: openssl-dbg
 Version: 3.6.0-r0
-Recommends: libcrypto-dbg, libssl-dbg
+Recommends: glibc-dbg, libcrypto-dbg, libssl-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 79ee408c6e3c8fd2d58160b81b0c69f3
-SHA256sum: f3d9289de36718dec2d93600a99d392c486028b700774afdb7509d173e5a6ae5
-Size: 7177752
+MD5Sum: aed89a29492d6e498dc82cba0de21ce0
+SHA256sum: 50e5757623ed6791dcf9f4b6266d95bcb0739d5cae085cdbaeae6bb13eaa47fe
+Size: 7177754
 Filename: openssl-dbg_3.6.0-r0_vuuno4kse.ipk
 Source: openssl_3.5.4.bb
 Description: Secure Socket Layer - Debugging files
@@ -13903,13 +13924,13 @@ Priority: optional
 
 Package: openssl-dev
 Version: 3.6.0-r0
-Recommends: libcrypto-dev, libssl-dev, openssl (= 3.6.0-r0), openssl-conf-dev, perl-dev
+Recommends: glibc-dev, libcrypto-dev, libssl-dev, openssl (= 3.6.0-r0), openssl-conf-dev, perl-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: f6b45e1b0cc9eddc0586df46c3b32852
-SHA256sum: e460a9f281390c6aea1451325e3061e1e94db4409a1d7565f4c9d266bab67723
-Size: 385790
+MD5Sum: df62532c1c0bbabfea0e07368662c7f9
+SHA256sum: eb0a81d477d5de41b47672c9bde86bcb7b2365c0fbc87af9e1e08d30d8a287de
+Size: 385794
 Filename: openssl-dev_3.6.0-r0_vuuno4kse.ipk
 Source: openssl_3.5.4.bb
 Description: Secure Socket Layer - Development files
@@ -13920,13 +13941,13 @@ Priority: optional
 
 Package: openssl-engines
 Version: 3.6.0-r0
-Depends: libcrypto3 (>= 3.6.0)
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libcrypto3 (>= 3.6.0)
 Section: libs/network
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 54fb606404dcf1b24aeaeaf9a2047d14
-SHA256sum: 1fcff41e6ea4623aa65f64c33a828b5e0aaff6124ed19e70ade571baec5ffc26
-Size: 22582
+MD5Sum: 06e72bf4760502f6393c5a781862a912
+SHA256sum: 9b48558abd93d1eae0d9a42af4dba1a6934631afc2210ce2f379c46354f9d2eb
+Size: 22604
 Filename: openssl-engines_3.6.0-r0_vuuno4kse.ipk
 Source: openssl_3.5.4.bb
 Description: Secure Socket Layer
@@ -13954,13 +13975,13 @@ Priority: optional
 
 Package: openssl-ossl-module-legacy
 Version: 3.6.0-r0
-Depends: libcrypto3 (>= 3.6.0)
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libcrypto3 (>= 3.6.0)
 Section: libs/network
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 10c4cff632632995dde443fb9b67f45c
-SHA256sum: f1d12283232b25c0c51b4727554f77f51d0bc956aa00fe047503bb0d2be1cbe7
-Size: 34754
+MD5Sum: 624c2a9cbe3aa6d02f3c654182957b7b
+SHA256sum: 23b88dd40c98143715c07edb4fbf800827e4967fcc83a862f8e5784637912d12
+Size: 34774
 Filename: openssl-ossl-module-legacy_3.6.0-r0_vuuno4kse.ipk
 Source: openssl_3.5.4.bb
 Description: Secure Socket Layer
@@ -14004,13 +14025,13 @@ Priority: optional
 
 Package: openssl10-dbg
 Version: 1.0.2u-r0
-Recommends: libcrypto10-dbg
+Recommends: glibc-dbg, libcrypto10-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 0b362f784307b4dc138de635d4302145
-SHA256sum: 676307d8643522c1e7d9aed86a448b1740c96d907c9aaa8e04fb4155deeb5d25
-Size: 2726298
+MD5Sum: 107fc1330e4030ee8b3cf4d217c73ace
+SHA256sum: 13209142fc61bc556283db249325f0759e4aa87a023d368904749c7cb4e72d67
+Size: 2726306
 Filename: openssl10-dbg_1.0.2u-r0_vuuno4kse.ipk
 Source: openssl10_1.0.2u.bb
 Description: Secure Socket Layer - Debugging files
@@ -14021,13 +14042,13 @@ Priority: optional
 
 Package: openssl10-dev
 Version: 1.0.2u-r0
-Recommends: cryptodev-linux-dev, libcrypto10-dev, openssl10 (= 1.0.2u-r0)
+Recommends: cryptodev-linux-dev, glibc-dev, libcrypto10-dev, openssl10 (= 1.0.2u-r0)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 58de61bd36c9d831cedd2d786a69d960
-SHA256sum: 846363282f60eeffd39e9fd42c2326995add2a8163a4db57ec2f816f264351d4
-Size: 296394
+MD5Sum: 8bbb2cc277332aff58386d0b3876937f
+SHA256sum: 493ae0a65e73a05c4d3f312a59d26ad1c5963a2562c3f5bfe0a7faaa201451aa
+Size: 296398
 Filename: openssl10-dev_1.0.2u-r0_vuuno4kse.ipk
 Source: openssl10_1.0.2u.bb
 Description: Secure Socket Layer - Development files
@@ -14038,13 +14059,13 @@ Priority: optional
 
 Package: openssl10-engines
 Version: 1.0.2u-r0
-Depends: libcrypto1.0.2 (>= 1.0.2u)
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libcrypto1.0.2 (>= 1.0.2u)
 Section: libs/network
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 7c766d75c62cfdc194c886dea5f25704
-SHA256sum: b1803cba975925768153764ffb317e10b728b0c5346cd20d4d8922cb835b174f
-Size: 63074
+MD5Sum: 033d7abc37b9f77b2de2aa4aaab22ea9
+SHA256sum: 1bb5154c24b6fe38be82d4ea32d0d95177487a6313e16da7608f85934a58bad7
+Size: 63096
 Filename: openssl10-engines_1.0.2u-r0_vuuno4kse.ipk
 Source: openssl10_1.0.2u.bb
 Description: Secure Socket Layer
@@ -15839,12 +15860,13 @@ Priority: optional
 
 Package: showiframe-dbg
 Version: 1.4-r0
+Recommends: glibc-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 4bd842ca08fd6edb4bd5fc7cc6685cf3
-SHA256sum: 1e289c0067bfc139f0e929f4a0fe7af297e91c9b2e418918576b3899f98bb5f2
-Size: 3826
+MD5Sum: feb1c300def73e4619e2c5633a3493cf
+SHA256sum: e1ed26f38e3318c871d7bfb5dfd58ad60371dee6dfc49550889157ae634b206f
+Size: 3840
 Filename: showiframe-dbg_1.4-r0_vuuno4kse.ipk
 Source: showiframe.bb
 Description: utility to show an mpeg2/4 iframe on a linuxtv video device - Debugging files
@@ -15855,13 +15877,13 @@ Priority: optional
 
 Package: showiframe-dev
 Version: 1.4-r0
-Recommends: showiframe (= 1.4-r0)
+Recommends: glibc-dev, showiframe (= 1.4-r0)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 9f5ccb46daf092cae851e03183d660f1
-SHA256sum: 1273384b0585001b0f2a09d6f1aef3811d58449b2bb53c8069da3f2644c24a38
-Size: 642
+MD5Sum: b462c35df98c053300cb9bbe50c0b389
+SHA256sum: 8df82c2e10e2b0e935a35dc4f2c1f60183975116ab642711737e0a678e0e1d43
+Size: 650
 Filename: showiframe-dev_1.4-r0_vuuno4kse.ipk
 Source: showiframe.bb
 Description: utility to show an mpeg2/4 iframe on a linuxtv video device - Development files
@@ -15872,12 +15894,13 @@ Priority: optional
 
 Package: showiframe
 Version: 1.4-r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: d2c5cbfe69426592c6906a3943010c9b
-SHA256sum: d4e2442737a3c7af76c9f9ef9c93c019d7fd8c9d362019c645c63502a65338f9
-Size: 3294
+MD5Sum: 1ffe115d3be45a3d381136c7c4a36d1d
+SHA256sum: 9441e255d4d2a6f06f4ed6dcf6d8c33bf5404dbced2dced3a1641d6a18a26778
+Size: 3328
 Filename: showiframe_1.4-r0_vuuno4kse.ipk
 Source: showiframe.bb
 Description: utility to show an mpeg2/4 iframe on a linuxtv video device
@@ -15888,12 +15911,13 @@ Priority: optional
 
 Package: sysvinit-dbg
 Version: 3.14-r0.2
+Recommends: glibc-dbg, libxcrypt-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: a40122227d4c3942788ad6416a9b615a
-SHA256sum: 5e311ee4c64384c5f4b3c5a25a8833538eb84b4d81c23cff64edc2e3cbb09791
-Size: 195142
+MD5Sum: c27ad2ff715e06375a26cfe7898ba768
+SHA256sum: dae2f477967886047c549f89723b25ad78204ec437aafbbe3620a19a69aa63c1
+Size: 195168
 Filename: sysvinit-dbg_3.14-r0.2_vuuno4kse.ipk
 Source: sysvinit_3.14.bb
 Description: System-V like init - Debugging files
@@ -15904,13 +15928,13 @@ Priority: optional
 
 Package: sysvinit-dev
 Version: 3.14-r0.2
-Recommends: base-passwd-dev, initd-functions-dev, sysvinit (= 3.14-r0.2), sysvinit-inittab-dev, sysvinit-pidof-dev, update-alternatives-opkg-dev
+Recommends: base-passwd-dev, glibc-dev, initd-functions-dev, libxcrypt-dev, sysvinit (= 3.14-r0.2), sysvinit-inittab-dev, sysvinit-pidof-dev, update-alternatives-opkg-dev
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 8a7caec992f55d2677bf192d2eee4231
-SHA256sum: 2b20597d763489eb2dc6f8040f5c284c7ac358b56f87acec5b46c4d8737e29ff
-Size: 2176
+MD5Sum: 10e89e1feec36defb9443c56b56e2d0a
+SHA256sum: 167e17b29aaef1de223a4ab9aeecdf249fafafc804b20fd4e6efc202ed42f4c7
+Size: 2190
 Filename: sysvinit-dev_3.14-r0.2_vuuno4kse.ipk
 Source: sysvinit_3.14.bb
 Description: System-V like init - Development files
@@ -15989,13 +16013,13 @@ Priority: optional
 
 Package: sysvinit-pidof
 Version: 3.14-r0.2
-Depends: update-alternatives-opkg
+Depends: libc6 (>= 2.42+git0+e34453cd6a), update-alternatives-opkg
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 88045706092344d4fffd39de0fb3f312
-SHA256sum: 6cc767323fdb6ab8f469984b210ca0fcb5749ca4648e2faaea30ed5236c91ceb
-Size: 9000
+MD5Sum: 5dc1981bbdc67c0122c79111c7c3d720
+SHA256sum: 136ff8210997503ddcf0237d9342cb012470c3f8e60da4d367c5b30999c9f4ef
+Size: 9030
 Filename: sysvinit-pidof_3.14-r0.2_vuuno4kse.ipk
 Source: sysvinit_3.14.bb
 Description: System-V like init
@@ -16006,13 +16030,13 @@ Priority: optional
 
 Package: sysvinit-sulogin
 Version: 3.14-r0.2
-Depends: update-alternatives-opkg
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libcrypt2 (>= 4.4.38), update-alternatives-opkg
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: f7d2d91188bc984154493fc1c91acffe
-SHA256sum: 6cdd0d52081980f4c98f935270d6d1ae61c3410511f68b336f4ac5874d892272
-Size: 10756
+MD5Sum: 721aa29e6fce1351213a85d5067b5083
+SHA256sum: fb5a2bda302ef56044cac0fe3d598592cc345b9fbb5233ed2f39ad48d2242b31
+Size: 10796
 Filename: sysvinit-sulogin_3.14-r0.2_vuuno4kse.ipk
 Source: sysvinit_3.14.bb
 Description: System-V like init
@@ -16023,13 +16047,13 @@ Priority: optional
 
 Package: sysvinit
 Version: 3.14-r0.2
-Depends: base-passwd, initd-functions, sysvinit-inittab, sysvinit-pidof, update-alternatives-opkg
+Depends: base-passwd, initd-functions, libc6 (>= 2.42+git0+e34453cd6a), sysvinit-inittab, sysvinit-pidof, update-alternatives-opkg
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: ecf6c386312aa8f08fe4063f91e9236e
-SHA256sum: eb180837360bbc27835cc1b8c07c61fdce0abd9b40a6de304a0c77aa97efe42a
-Size: 59934
+MD5Sum: 37b148d2a76d3fee37fe0f5a115e662e
+SHA256sum: 42e49a81cc7e0c497c4196fc68e850e6ea3b6ad62f162596350c844a6374fe07
+Size: 59966
 Filename: sysvinit_3.14-r0.2_vuuno4kse.ipk
 Source: sysvinit_3.14.bb
 Description: System-V like init
@@ -16040,12 +16064,13 @@ Priority: optional
 
 Package: vuplus-blindscan-dvbc-utils
 Version: 5.1-r11
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: dbd4d49d561b8b2d1bd9cd26f8c094e5
-SHA256sum: 9884185c7c96fd604dd635687ed54557880ebd5a9167155e5fc1ac1f16e5d48a
-Size: 511978
+MD5Sum: d32e26bfa9f68a3f1ac0f1b8365f0f20
+SHA256sum: c1b51c9cda6e0127cb4b6c3e0ce67806a14e6ff184c7e4790a1f6d5c4322d2bb
+Size: 512012
 Filename: vuplus-blindscan-dvbc-utils_5.1-r11_vuuno4kse.ipk
 Source: vuplus-blindscan-utils.bb
 Description: Utilities for transponder & dvb-s blindscan
@@ -16072,12 +16097,13 @@ Priority: optional
 
 Package: vuplus-blindscan-dvbs-utils
 Version: 5.1-r11
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 576fb50de7c8f2961d6f97433899f8f8
-SHA256sum: 3d3873cb51d316fe435e6019de7bbcb04282f92f0f294e5a5c689123704890ce
-Size: 165472
+MD5Sum: a3afc0230f1eece895d1fe01d2b1ed2a
+SHA256sum: ad278b6e3fcc16ca925b1eade2cbe2192e049dff648824e35a805b48773d896f
+Size: 165506
 Filename: vuplus-blindscan-dvbs-utils_5.1-r11_vuuno4kse.ipk
 Source: vuplus-blindscan-utils.bb
 Description: Utilities for transponder & dvb-s blindscan
@@ -16088,12 +16114,13 @@ Priority: optional
 
 Package: vuplus-hdmi-in-helper-dbg
 Version: 1.0-r4
+Recommends: glibc-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 9daa7d546a829b6be97f7989090f0e6a
-SHA256sum: 155221d7edb9dcf495d532846f9d1a69b2dee78ee6ea6ace27eae38340733332
-Size: 588
+MD5Sum: a23c7241297b95ce8f94d1edf02c4d5b
+SHA256sum: 2c2cdd28f9ec63323d9833c13724addd5458762e9a1d034b8947b8a29791e006
+Size: 600
 Filename: vuplus-hdmi-in-helper-dbg_1.0-r4_vuuno4kse.ipk
 Source: vuplus-hdmi-in-helper.bb
 Description: vuplus-hdmi-in-helper - Debugging files
@@ -16104,13 +16131,13 @@ Priority: required
 
 Package: vuplus-hdmi-in-helper-dev
 Version: 1.0-r4
-Recommends: initscripts-dev, update-rc.d-dev, vuplus-hdmi-in-helper (= 1.0-r4)
+Recommends: glibc-dev, initscripts-dev, update-rc.d-dev, vuplus-hdmi-in-helper (= 1.0-r4)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 5388c0906cef7cb72a6a567ef15495b2
-SHA256sum: c95e4bf45c2bf58c3d3c87a7a26814dba6873cdfa1efeab5a6a45766f16addc4
-Size: 640
+MD5Sum: 5783cd03d9925fd29ab60610b47f26ea
+SHA256sum: 121d06ec7ce0345dcbc4a412ecbb8c2045bb087cb0e8c05d027be181cf37c18e
+Size: 644
 Filename: vuplus-hdmi-in-helper-dev_1.0-r4_vuuno4kse.ipk
 Source: vuplus-hdmi-in-helper.bb
 Description: vuplus-hdmi-in-helper - Development files
@@ -16121,13 +16148,14 @@ Priority: required
 
 Package: vuplus-hdmi-in-helper
 Version: 1.0-r4
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Recommends: update-rc.d
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: cab7ab6f79fa5b765d5f835fdd7e319d
-SHA256sum: d0af7b4bd01208ddf6b517b5df88b4730a8eaf9818c62ef50292f2ab5204e7e1
-Size: 4174
+MD5Sum: cb8f10a0b2f8a20f5eb6ab0755fce9d9
+SHA256sum: 8c130562453f45e2abb96317d2251ef3fcfc398056229c20410af7f2888ae08f
+Size: 4202
 Filename: vuplus-hdmi-in-helper_1.0-r4_vuuno4kse.ipk
 Source: vuplus-hdmi-in-helper.bb
 Description: vuplus-hdmi-in-helper
@@ -16187,12 +16215,13 @@ Priority: required
 
 Package: vuplus-libgles-vuuno4kse-dbg
 Version: 17.1-20210407.r0
+Recommends: glibc-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 0aac68b0d6781b016acab383f72df02b
-SHA256sum: bf7d4eb66c5504a34a0c6ce5ae3083eb627e033d27748624ba693db2cee2d873
-Size: 596
+MD5Sum: 74674b9494ddb9204a57b02c48cd5d09
+SHA256sum: a3fee4451916b1fac3962eac29ccd7a562879edf8ee7e8d3844f52db5f4f1b04
+Size: 610
 Filename: vuplus-libgles-vuuno4kse-dbg_17.1-20210407.r0_vuuno4kse.ipk
 Source: vuplus-libgles-vuuno4kse.bb
 Description: libgles for vuuno4kse - Debugging files
@@ -16203,13 +16232,13 @@ Priority: required
 
 Package: vuplus-libgles-vuuno4kse-dev
 Version: 17.1-20210407.r0
-Recommends: vuplus-libgles-vuuno4kse (>= 17.1-20210407.r0), vuplus-libgles-vuuno4kse (<< 17.1-20210407.r0.0)
+Recommends: glibc-dev, vuplus-libgles-vuuno4kse (>= 17.1-20210407.r0), vuplus-libgles-vuuno4kse (<< 17.1-20210407.r0.0)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 8450cb79031ad963adf357bc8d6070a6
-SHA256sum: ddc83a200565d1a59918cc44ad116719c2f24bb021978a6f5407a90027ad57c8
-Size: 80212
+MD5Sum: 6fef13a2c853bec06511f05f13097a85
+SHA256sum: fd99ab283e6ef74a601776c2b26a366ee184dafe517bc0292879fcd98efc4ca3
+Size: 80218
 Filename: vuplus-libgles-vuuno4kse-dev_17.1-20210407.r0_vuuno4kse.ipk
 Source: vuplus-libgles-vuuno4kse.bb
 Description: libgles for vuuno4kse - Development files
@@ -16220,13 +16249,14 @@ Priority: required
 
 Package: vuplus-libgles-vuuno4kse
 Version: 17.1-20210407.r0
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Provides: libEGL.so, libGLESv2.so, libgles, virtual-egl, virtual-libgles1, virtual-libgles2
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: f3fd029c15fbfdec03175283fa8d550d
-SHA256sum: bc58db953eb3fa4992e8bf303ea4d06cf181e936587d6d62d0559aa7f71622a1
-Size: 3898840
+MD5Sum: 9e4d9970e0d18ed775d34cb74d6026ed
+SHA256sum: 5f4dd9a42162761b786b0eefcd255beaac47fbbd974c657772b961b2723ff326
+Size: 3898870
 Filename: vuplus-libgles-vuuno4kse_17.1-20210407.r0_vuuno4kse.ipk
 Source: vuplus-libgles-vuuno4kse.bb
 Description: libgles for vuuno4kse
@@ -16237,12 +16267,13 @@ Priority: required
 
 Package: vuplus-platform-util-vuuno4kse-dbg
 Version: 17.1-20210407.r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 9e99d9584d4aaa7f83036c3ba4758d97
-SHA256sum: b23fd27c7d29ba4d6f0fe4c14004d37db2c0c2998c9d8b07678d5848ba75454a
-Size: 610
+MD5Sum: e334cc2bb2064f6e3cd653dbb19835eb
+SHA256sum: bb8eb51eb62206c90de5c22f57a832b2f7478baefced8e6c63278ebe70e134ca
+Size: 638
 Filename: vuplus-platform-util-vuuno4kse-dbg_17.1-20210407.r0_vuuno4kse.ipk
 Source: vuplus-platform-util-vuuno4kse.bb
 Description: Platform Util drivers for vuuno4kse - Debugging files
@@ -16253,13 +16284,13 @@ Priority: required
 
 Package: vuplus-platform-util-vuuno4kse-dev
 Version: 17.1-20210407.r0
-Recommends: gptfdisk-dev, initscripts-dev, update-rc.d-dev, vuplus-platform-util-vuuno4kse (>= 17.1-20210407.r0), vuplus-platform-util-vuuno4kse (<< 17.1-20210407.r0.0)
+Recommends: glibc-dev, gptfdisk-dev, initscripts-dev, libgcc-dev, libstdc++-dev, update-rc.d-dev, vuplus-platform-util-vuuno4kse (>= 17.1-20210407.r0), vuplus-platform-util-vuuno4kse (<< 17.1-20210407.r0.0)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: c2e4ee9d807e1d50dd396e1694cbafe0
-SHA256sum: 29fb086681070c46a5fdcbb34de91bcdce10a4e297b901d833768dfb3e4bbb85
-Size: 682
+MD5Sum: 0b1defd4ea6b292d0c3d2682089db733
+SHA256sum: 12f75b2436624c77c73c5fb3e8ecb7c8a523457b05a1db32d75b44dc7c024f65
+Size: 700
 Filename: vuplus-platform-util-vuuno4kse-dev_17.1-20210407.r0_vuuno4kse.ipk
 Source: vuplus-platform-util-vuuno4kse.bb
 Description: Platform Util drivers for vuuno4kse - Development files
@@ -16270,14 +16301,14 @@ Priority: required
 
 Package: vuplus-platform-util-vuuno4kse
 Version: 17.1-20210407.r0
-Depends: gptfdisk
+Depends: gptfdisk, libc6 (>= 2.42+git0+e34453cd6a), libgcc1 (>= 15.2.0), libstdc++6 (>= 15.2.0)
 Recommends: update-rc.d
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 5b616a4066108a6afbdfdd210b5dc1fa
-SHA256sum: 7638b0565afc7cfa1a875c98908b1c3bef24990cad853bae5db92cd8f8732f24
-Size: 91424
+MD5Sum: 841f393019228ffbd994a34e813fb045
+SHA256sum: fe148ebbd8a9db35ce03ee7bea1fe8d04130e9f807ff1c75dc09e280ef2c151c
+Size: 91472
 Filename: vuplus-platform-util-vuuno4kse_17.1-20210407.r0_vuuno4kse.ipk
 Source: vuplus-platform-util-vuuno4kse.bb
 Description: Platform Util drivers for vuuno4kse
@@ -16288,12 +16319,13 @@ Priority: required
 
 Package: vuplus-shutdown-dbg
 Version: 1.0-r5
+Recommends: glibc-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 81a5b724bf480f312e33055fb21525cc
-SHA256sum: 72f296c0c6242434d4c76b8aa3f236e7c720782125a58465fe122aafc49dda6f
-Size: 590
+MD5Sum: b3e453c16810ee8a11108339364599a7
+SHA256sum: dd468b63e9bf4219fc81b7034f80c1b710771dcf9939d9cdfe5d10f382b1a371
+Size: 606
 Filename: vuplus-shutdown-dbg_1.0-r5_vuuno4kse.ipk
 Source: vuplus-shutdown.bb
 Description: vuplus-shutdown version 1.0-r5 - Debugging files
@@ -16304,13 +16336,13 @@ Priority: optional
 
 Package: vuplus-shutdown-dev
 Version: 1.0-r5
-Recommends: initscripts-dev, update-rc.d-dev, vuplus-shutdown (= 1.0-r5)
+Recommends: glibc-dev, initscripts-dev, update-rc.d-dev, vuplus-shutdown (= 1.0-r5)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: b29dff45d307f70d4e46ae35c246260a
-SHA256sum: 3bc5fca26931612c1fd2b9a0c29f446801d920f649f52573854b91dbf3a2a5bc
-Size: 644
+MD5Sum: f9c2d87429cbde3653158524e15317f3
+SHA256sum: c73c3525daebb8313f231642f8ec6e6e639133e78a69a1af1c4058c6e25ca9ac
+Size: 650
 Filename: vuplus-shutdown-dev_1.0-r5_vuuno4kse.ipk
 Source: vuplus-shutdown.bb
 Description: vuplus-shutdown version 1.0-r5 - Development files
@@ -16321,13 +16353,14 @@ Priority: optional
 
 Package: vuplus-shutdown
 Version: 1.0-r5
+Depends: libc6 (>= 2.42+git0+e34453cd6a)
 Recommends: update-rc.d
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 90f4e8ce78a92f57106eed26b0f966fa
-SHA256sum: ad18ce9adcd8d8f1eeb6856466c51621f53f874fb77bdef6128ec0395c226cf0
-Size: 5842
+MD5Sum: db9bbe300fd54f649d777e77337653b2
+SHA256sum: e81665574422b1caff6e66e20cd2b593709bd3d595f70bb34a652fd10cae685f
+Size: 5872
 Filename: vuplus-shutdown_1.0-r5_vuuno4kse.ipk
 Source: vuplus-shutdown.bb
 Description: vuplus-shutdown version 1.0-r5
@@ -16338,12 +16371,13 @@ Priority: optional
 
 Package: vuplus-transtreamproxy-dbg
 Version: 1.1+git41+7275da40+7275da4c95-r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 1288ce1241259c9dcc6e90ef6beedb65
-SHA256sum: 64e67dd6a1966fc9abc7b4fa1365da75fb0db382ef8ebc9dd55d50de5f5ffa75
-Size: 444488
+MD5Sum: 3267abd978d81132c60199c08bcfe5ef
+SHA256sum: e84a706cfecff15da13e1738bc89483f9108616e29ce14f33ee7d03c9242cb98
+Size: 444516
 Filename: vuplus-transtreamproxy-dbg_1.1+git41+7275da40+7275da4c95-r0_vuuno4kse.ipk
 Source: vuplus-transtreamproxy.bb
 Description: streamproxy manages streaming data to a Mobile device using enigma2 - Debugging files
@@ -16354,13 +16388,13 @@ Priority: required
 
 Package: vuplus-transtreamproxy-dev
 Version: 1.1+git41+7275da40+7275da4c95-r0
-Recommends: boost-dev, virtual-inetd-dev, vuplus-transtreamproxy (= 1.1+git41+7275da40+7275da4c95-r0)
+Recommends: boost-dev, glibc-dev, libgcc-dev, libstdc++-dev, virtual-inetd-dev, vuplus-transtreamproxy (= 1.1+git41+7275da40+7275da4c95-r0)
 Section: devel
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 1a272307ab0aa3081352d3a9c675e442
-SHA256sum: f980cd721a7481aa6cffc84b9278052e68997d7b339c6b0011db5d5588c64487
-Size: 692
+MD5Sum: 6f0455ac9efbf068c2ec657c34adef7d
+SHA256sum: 77e66bf5da87b16af46e29c439d64f7f61ff371e18a4bd9eb4b9475c40a51711
+Size: 710
 Filename: vuplus-transtreamproxy-dev_1.1+git41+7275da40+7275da4c95-r0_vuuno4kse.ipk
 Source: vuplus-transtreamproxy.bb
 Description: streamproxy manages streaming data to a Mobile device using enigma2 - Development files
@@ -16371,14 +16405,14 @@ Priority: required
 
 Package: vuplus-transtreamproxy
 Version: 1.1+git41+7275da40+7275da4c95-r0
-Depends: virtual-inetd
+Depends: libc6 (>= 2.42+git0+e34453cd6a), libgcc1 (>= 15.2.0), libstdc++6 (>= 15.2.0), virtual-inetd
 Provides: virtual-transtreamproxy
 Section: base
 Architecture: vuuno4kse
 Maintainer: mizouh1984 <https://github.com/mizouh1984>
-MD5Sum: 85fe78183f4bd1d344516fbd7398569d
-SHA256sum: ef30b72ba56a14a7e653d4ef4a78ff2b0c41988b28697abbd9336bd54b2b8bc6
-Size: 40298
+MD5Sum: 9affbf92b0ccfa54b08acbf69d0b0922
+SHA256sum: 913fae53031a09105f4e0bb3d34291e42101017421bd3cb4597a728ccadaa186
+Size: 40348
 Filename: vuplus-transtreamproxy_1.1+git41+7275da40+7275da4c95-r0_vuuno4kse.ipk
 Source: vuplus-transtreamproxy.bb
 Description: streamproxy manages streaming data to a Mobile device using enigma2
