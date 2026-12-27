@@ -1257,15 +1257,15 @@ Size: 91076
 MD5Sum: 91269784e500d721d2aa94036281a0d7
 
 Package: mizos-update
-Version: 1.0-r10
+Version: 1.0-r11
 Section: base
 Priority: optional
 Architecture: all
 Maintainer: mizouh1984
-Description: MizOS 1.0 OTA update (mizos-softcam feed, MessageBox contrast fix, 3D M2 branding & smart OTA)
-Filename: mizos-update_1.0-r10_all.ipk
-Size: 1928526
-MD5Sum: 747aaf72a7bd951440f28c726c9cf6e8
+Description: MizOS 1.0 OTA update (zero bootlogo clash, mizos-softcam feed, MizOS Flash Online, OTA log)
+Filename: mizos-update_1.0-r11_all.ipk
+Size: 1937890
+MD5Sum: 0cee59a86d6805a492f0aeb878617302
 
 Package: netbase
 Version: 1:6.5-r0.2
