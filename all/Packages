@@ -1465,14 +1465,14 @@ MD5Sum: 791373d8c09ac1aa0735475e717e24b8
 SHA256sum: b07ec8816d43ba00640e990af0fc5ed2507a4b0ffbeb9d5780dee73b59446daa
 
 Package: mizos-update
-Version: 1.0-r6
+Version: 1.0-r7
 Section: base
 Priority: optional
 Architecture: all
 Maintainer: mizouh1984
-Filename: mizos-update_1.0-r6_all.ipk
-Size: 153332
-MD5Sum: 6649f9ccae0e44d5a0cd9851d9ea7e69
-SHA256sum: a23f80eaf71c678d7247c6bddb53b6153877c0d1b7b1485ae15af410c993e298
-Description: MizOS 1.0 OTA update (SoftcamSetup key_blue/MENU fix, recurring + manual OTA updater)
+Filename: mizos-update_1.0-r7_all.ipk
+Size: 158515
+MD5Sum: 745b54b84ece718f6ca4f0eb3c2cae37
+SHA256sum: 4768051e990716934269e51514f4010f62c0ad374d97bd35c0162dfbbf20aab8
+Description: MizOS 1.0 OTA update (fixed Setup.py MENU/Info overlap & yellow text contrast)
 
