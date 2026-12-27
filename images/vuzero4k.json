@@ -1,11 +1,6 @@
-{
-  "1.0 release": {
-    "MizOS-1.0-vuzero4k-20261226_usb.zip": {
-      "link": "https://github.com/mizouh1984/mizos-enigma2/releases/download/v1.0-vuzero4k/MizOS-1.0-vuzero4k-20261226_usb.zip",
-      "name": "MizOS-1.0-vuzero4k-20261226_usb.zip",
-      "size": 146257138,
-      "date": "1798274698",
-      "public": "y"
-    }
-  }
-}
+[
+  [
+    "MizOS",
+    "https://mizouh1984.github.io/mizos-feeds/images/vuzero4k-list.json"
+  ]
+]

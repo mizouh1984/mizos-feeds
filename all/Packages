@@ -1471,8 +1471,8 @@ Priority: optional
 Architecture: all
 Maintainer: mizouh1984
 Filename: mizos-update_1.0-r3_all.ipk
-Size: 157524
-MD5Sum: 96e52117487ce9548043a7b59de0292a
-SHA256sum: c9b2ddcebc17bb2fb12a6d957f0131521c9e557cbfece4cb7671929f0700b011
-Description: MizOS 1.0-r3 (480x320 LCD, MizOSUpdater popup, MizOS Flash Online, VirtualKeyBoard)
+Size: 148897
+MD5Sum: d0e0d40d64d727e47e70a69b5f172c21
+SHA256sum: 8f1e98f8e7301927d1a97944a4640e864d8216488a872f4518b0ecd0bdda9f12
+Description: MizOS 1.0 OTA update (auto Softcam bridge, OTA popup, 480x320 LCD, contrast fix)
 
