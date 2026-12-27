@@ -1257,15 +1257,15 @@ Size: 91076
 MD5Sum: 91269784e500d721d2aa94036281a0d7
 
 Package: mizos-update
-Version: 1.0-r11
+Version: 1.0-r12
 Section: base
 Priority: optional
 Architecture: all
 Maintainer: mizouh1984
-Description: MizOS 1.0 OTA update (zero bootlogo clash, mizos-softcam feed, MizOS Flash Online, OTA log)
-Filename: mizos-update_1.0-r11_all.ipk
-Size: 1937890
-MD5Sum: 0cee59a86d6805a492f0aeb878617302
+Description: MizOS 1.0.r12 OTA update (live display version 1.0.r12, MizOS feedsurl, zero clash)
+Filename: mizos-update_1.0-r12_all.ipk
+Size: 1938046
+MD5Sum: 8261b02e392d10fbef02654773df8d83
 
 Package: netbase
 Version: 1:6.5-r0.2
