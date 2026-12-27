@@ -1257,15 +1257,15 @@ Size: 91076
 MD5Sum: 91269784e500d721d2aa94036281a0d7
 
 Package: mizos-update
-Version: 1.0-r8
+Version: 1.0-r9
 Section: base
 Priority: optional
 Architecture: all
 Maintainer: mizouh1984
-Description: MizOS 1.0 OTA update (3D M2 logos, Starting Gui bootlogo, smart OTA updater, yellow button polish)
-Filename: mizos-update_1.0-r8_all.ipk
-Size: 1928497
-MD5Sum: 301827bdcfac39c75c99bafe071b3a0d
+Description: MizOS 1.0 OTA update (root:root ownership, clean ./ paths, 3D M2 branding & smart OTA)
+Filename: mizos-update_1.0-r9_all.ipk
+Size: 1928434
+MD5Sum: 06916b955ea84e0c123cea9584cd7beb
 
 Package: netbase
 Version: 1:6.5-r0.2
