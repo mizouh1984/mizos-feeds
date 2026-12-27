@@ -1465,14 +1465,14 @@ MD5Sum: 791373d8c09ac1aa0735475e717e24b8
 SHA256sum: b07ec8816d43ba00640e990af0fc5ed2507a4b0ffbeb9d5780dee73b59446daa
 
 Package: mizos-update
-Version: 1.0-r4
+Version: 1.0-r5
 Section: base
 Priority: optional
 Architecture: all
 Maintainer: mizouh1984
-Filename: mizos-update_1.0-r4_all.ipk
-Size: 153275
-MD5Sum: c68b71e91d59045df0ff07075dbf453e
-SHA256sum: 1345c7bc3790734aecb2983f4002d582e50abb599b6809864bb0c07c09721693
-Description: MizOS 1.0 OTA update (live Softcam watcher, 480x320 LCD, OTA popup, contrast fix)
+Filename: mizos-update_1.0-r5_all.ipk
+Size: 153317
+MD5Sum: 83938a6bd1e4c01db681d14d177bae77
+SHA256sum: 6035172ab278d43c343d1e55676ec17e14377bf4611df1f2e972904c30bb8354
+Description: MizOS 1.0 OTA update (SoftcamSetup FHD fix, stale cam cleanup, contrast polish)
 
