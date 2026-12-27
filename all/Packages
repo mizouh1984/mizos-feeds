@@ -572,128 +572,6 @@ HomePage: https://github.com/mizouh1984/mizos-enigma2
 License: GPL-2.0-or-later
 Priority: optional
 
-Package: enigma2-plugin-extensions-adhkar-mizou1984
-Version: 1.0.2
-Depends: enigma2
-Section: extra
-Architecture: all
-Maintainer: mizouh1984
-MD5Sum: deda37ee26c0f0ac60874da3d0bdd06c
-Size: 44100
-Filename: enigma2-plugin-extensions-adhkar-mizou1984_1.0.2_all.ipk
-Description: Adhkar-mizou1984 Full HD Enigma2 Plugin (Arabic morning & evening reminders with customizable fonts, positions, MENU setup, and GitHub auto-updater)
-HomePage: https://github.com/mizouh1984/Adhkar-mizou1984
-Priority: optional
-
-Package: enigma2-plugin-extensions-epg-pro-mizouh1984
-Version: 3.0.0
-Depends: enigma2
-Replaces: enigma2-plugin-extensions-epg-pro-mizou1984
-Conflicts: enigma2-plugin-extensions-epg-pro-mizou1984
-Section: base
-Architecture: all
-Maintainer: mizouh1984
-MD5Sum: 3ad1f8ec10800410cd944acd8eef41d3
-Size: 71518
-Filename: enigma2-plugin-extensions-epg-pro-mizouh1984_3.0.0_all.ipk
-Description: Full-HD 1920x1080 EPG PRO mizouh1984 v3.0.0 for Enigma2 with bouquet selector entry, MENU settings, satellite auto-detection, on-zap EPG fetch, auto posters (TMDB + elcinema.com), unified SQLite cache, and GitHub OTA self-updater
-HomePage: https://github.com/mizouh1984/epg-pro-mizouh1984
-Priority: optional
-
-Package: enigma2-plugin-extensions-epgtranslator-ai-mizouh1984
-Version: 1.1.9
-Section: extensions
-Architecture: all
-Maintainer: mizou1984
-MD5Sum: 654ab9b891105b903888499f14225f59
-Size: 80402
-Filename: enigma2-plugin-extensions-epgtranslator-ai-mizouh1984_1.1.9_all.ipk
-Description: EpgTranslatorAIMizouh1984 - Full HD Enigma2 AI EPG Translator supporting 45+ official languages, Gemini/Groq/OpenAI keys, live translation bar, and Arabic RTL support.
-Priority: optional
-
-Package: enigma2-plugin-extensions-mizou1984backup
-Version: 1.4.1
-Section: misc
-Architecture: all
-Maintainer: mizouh1984
-MD5Sum: 24e19c8c679c3376d7cb865a0cbe103f
-Size: 54616
-Filename: enigma2-plugin-extensions-mizou1984backup_1.4.1_all.ipk
-Source: https://github.com/mizouh1984/mizou1984backup
-Description: Smart Enigma2 Backup & Restore Plugin (Settings, Softcams, Tuner, Network & Plugins)
-Priority: optional
-
-Package: enigma2-plugin-extensions-mizou1984store
-Version: 7.3.0
-Section: extra
-Architecture: all
-Maintainer: mizouh1984
-MD5Sum: e26de222c35057bd65a8ff83b4d6dbad
-Size: 223218
-Filename: enigma2-plugin-extensions-mizou1984store_7.3.0_all.ipk
-Description: Mizou1984 Store - Enigma2 All-in-One Panel
-Priority: optional
-
-Package: enigma2-plugin-extensions-mizouiptvbouquet
-Version: 2.1.2
-Section: extra
-Architecture: all
-Maintainer: Mizou1984
-MD5Sum: 46b9ae50aa8637524049e77574814117
-Size: 78158
-Filename: enigma2-plugin-extensions-mizouiptvbouquet_2.1.2_all.ipk
-Description: Multi-bouquet IPTV converter & periodic updater with PC Web Entry, EPG Pro Mizou1984 bridge & auto picon downloader.
-HomePage: https://github.com/mizouh1984/Mizou-IPTV-Bouquet
-Priority: optional
-
-Package: enigma2-plugin-extensions-mizouiptvfree
-Version: 1.5.3
-Section: extra
-Architecture: all
-Maintainer: Mizou1984
-MD5Sum: 0ed8110ba9c80351ecd069cb4c4a4984
-Size: 46144
-Filename: enigma2-plugin-extensions-mizouiptvfree_1.5.3_all.ipk
-Description: MizouIPTVFree - Auto-discover, check, OTA-update, and export Xtream & M3U IPTV playlists
-Priority: optional
-
-Package: enigma2-plugin-extensions-mizouscreenshot
-Version: 1.0.5
-Depends: aio-grab
-Section: extra
-Architecture: all
-Maintainer: mizouh1984
-MD5Sum: 5989d63a3e51f925db68350ca695c3a9
-Size: 16010
-Filename: enigma2-plugin-extensions-mizouscreenshot_all.ipk
-Description: Exclusive Enigma2 Screenshot Plugin by mizouh1984
-HomePage: https://github.com/mizouh1984/MizouScreenShot-Enigma2
-Priority: optional
-
-Package: enigma2-plugin-extensions-quranmizouh
-Version: 3.5.5
-Section: misc
-Architecture: all
-Maintainer: mizouh1984
-MD5Sum: 8e9303ebb49844fc1d7a822dd4b2d2e6
-Size: 102648
-Filename: enigma2-plugin-extensions-quranmizouh_3.5.5_all.ipk
-Description: Quran Reader - mizouh Al-Mutamayiz for Enigma2
-Priority: optional
-
-Package: enigma2-plugin-extensions-satmasterpro
-Version: 3.5.1
-Section: extra
-Architecture: all
-Maintainer: mizouh1984 <support@satmasterpro.org>
-MD5Sum: 0af48dc76c3809fd35f9626c04505084
-Size: 94086
-Filename: enigma2-plugin-extensions-satmasterpro_3.5.1_all.ipk
-Source: https://github.com/mizouh1984/SatMaster-Pro-mizou1984
-Description: Official Full HD Blind Scan, Per-Satellite Bouquets, Live Feeds Hunter & OTA IPK releases.
-HomePage: https://github.com/mizouh1984/SatMaster-Pro-mizou1984
-Priority: optional
-
 Package: enigma2-plugin-settings-defaultsat
 Version: 1.0+git138+58c4ef10+58c4ef19ed-r0
 Section: base
@@ -1452,4 +1330,135 @@ Size: 147400
 MD5Sum: afba2adda2b34220687158444005b5af
 SHA256sum: 01ec7bc2de83dfe22ad80b7643261093c561024a63eb8944c044cd8d68e615db
 Description: MizOS 1.0 logo, FHD VirtualKeyBoard skin and clean feeds update
+
+Package: enigma2-plugin-extensions-adhkar-mizou1984
+Version: 1.0.7
+Architecture: all
+Section: extra
+Priority: optional
+Maintainer: mizouh1984
+Depends: enigma2
+Description: Adhkar-mizou1984 WQHD (2560x1440) / Full HD Enigma2 Plugin (Arabic morning & evening Adhkar with full tashkeel, customizable fonts & positions, MENU setup, and automatic updates)
+Filename: enigma2-plugin-extensions-adhkar-mizou1984_1.0.7_all.ipk
+Size: 3802756
+MD5Sum: 163af1d3d075ebc60fff623cfe7dd2a1
+SHA256sum: cc26faa179477adb1a7aa49081d1dbcbafd3650072f2f7a580aabf7228b530a2
+
+Package: enigma2-plugin-extensions-epg-pro-mizouh1984
+Version: 3.0.0
+Description: Full-HD 1920x1080 EPG PRO mizouh1984 v3.0.0 for Enigma2 with bouquet selector entry, MENU settings, satellite auto-detection, on-zap EPG fetch, auto posters (TMDB + elcinema.com), unified SQLite cache, and GitHub OTA self-updater
+Section: base
+Priority: optional
+Maintainer: mizouh1984
+Architecture: all
+Homepage: https://github.com/mizouh1984/epg-pro-mizouh1984
+Depends: enigma2
+Replaces: enigma2-plugin-extensions-epg-pro-mizou1984
+Conflicts: enigma2-plugin-extensions-epg-pro-mizou1984
+Filename: enigma2-plugin-extensions-epg-pro-mizouh1984_3.0.0_all.ipk
+Size: 71518
+MD5Sum: 3ad1f8ec10800410cd944acd8eef41d3
+SHA256sum: 79de023647592593f243cec8183dc752604323de5ddc8b76712c9026e7b1adc5
+
+Package: enigma2-plugin-extensions-epgtranslator-ai-mizouh1984
+Version: 1.1.9
+Section: extensions
+Priority: optional
+Architecture: all
+Maintainer: mizou1984
+Description: EpgTranslatorAIMizouh1984 - Full HD Enigma2 AI EPG Translator supporting 45+ official languages, Gemini/Groq/OpenAI keys, live translation bar, and Arabic RTL support.
+Filename: enigma2-plugin-extensions-epgtranslator-ai-mizouh1984_1.1.9_all.ipk
+Size: 80402
+MD5Sum: 654ab9b891105b903888499f14225f59
+SHA256sum: ab32f4d4daccf2fc053727ce4721cd86dc890e51be9463a212e9daa59252d708
+
+Package: enigma2-plugin-extensions-mizou1984backup
+Version: 1.4.2
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: mizouh1984
+Description: Smart Enigma2 Backup & Restore Plugin (Settings, Softcams, Tuner, Network & Plugins)
+Source: https://github.com/mizouh1984/mizou1984backup
+Filename: enigma2-plugin-extensions-mizou1984backup_1.4.2_all.ipk
+Size: 54732
+MD5Sum: abe854fa992b436df549ecf651a75903
+SHA256sum: 765099347ecad748b76151dc391c611399129f32cf7f620eeb6680586d3cbf85
+
+Package: enigma2-plugin-extensions-mizou1984store
+Version: 7.3.0
+Description: Mizou1984 Store - Enigma2 All-in-One Panel
+Section: extra
+Priority: optional
+Maintainer: mizouh1984
+Architecture: all
+Filename: enigma2-plugin-extensions-mizou1984store_7.3.0_all.ipk
+Size: 223218
+MD5Sum: e26de222c35057bd65a8ff83b4d6dbad
+SHA256sum: 71ddaeff7e8f896f6b3390b3dbaae855ad04e7e3832af4f9e4de45e70aa9af36
+
+Package: enigma2-plugin-extensions-mizouiptvbouquet
+Version: 2.1.2
+Architecture: all
+Maintainer: Mizou1984
+Section: extra
+Priority: optional
+Homepage: https://github.com/mizouh1984/Mizou-IPTV-Bouquet
+Description: Multi-bouquet IPTV converter & periodic updater with PC Web Entry, EPG Pro Mizou1984 bridge & auto picon downloader.
+Filename: enigma2-plugin-extensions-mizouiptvbouquet_2.1.2_all.ipk
+Size: 78158
+MD5Sum: 46b9ae50aa8637524049e77574814117
+SHA256sum: c02ba2592c010d31985a56062bd99d8261678f6436bdf092f0d8ef6ed3ef5fc0
+
+Package: enigma2-plugin-extensions-mizouiptvfree
+Version: 1.5.3
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: Mizou1984
+Description: MizouIPTVFree - Auto-discover, check, OTA-update, and export Xtream & M3U IPTV playlists
+Filename: enigma2-plugin-extensions-mizouiptvfree_1.5.3_all.ipk
+Size: 46144
+MD5Sum: 0ed8110ba9c80351ecd069cb4c4a4984
+SHA256sum: 3d9508f2166183d276fb076041ca24875b270992ea827bc19b0959795a9070e5
+
+Package: enigma2-plugin-extensions-mizouscreenshot
+Version: 1.0.5
+Description: Exclusive Enigma2 Screenshot Plugin by mizouh1984
+Section: extra
+Priority: optional
+Maintainer: mizouh1984
+Architecture: all
+Homepage: https://github.com/mizouh1984/MizouScreenShot-Enigma2
+Depends: aio-grab
+Filename: enigma2-plugin-extensions-mizouscreenshot_all.ipk
+Size: 16010
+MD5Sum: 5989d63a3e51f925db68350ca695c3a9
+SHA256sum: 899472f71e83abd06897658e8125932d1fd86d5b04b4447fb57669d1a4fdef1b
+
+Package: enigma2-plugin-extensions-quranmizouh
+Version: 3.5.5
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: mizouh1984
+Description: Quran Reader - mizouh Al-Mutamayiz for Enigma2
+Filename: enigma2-plugin-extensions-quranmizouh_3.5.5_all.ipk
+Size: 102648
+MD5Sum: 8e9303ebb49844fc1d7a822dd4b2d2e6
+SHA256sum: 7c4b2a17531e8314ed0c6bdf5ecddffdbdb1a7fe5929b3fcda431b300e1508bc
+
+Package: enigma2-plugin-extensions-satmasterpro
+Version: 3.5.1
+Architecture: all
+Section: extra
+Priority: optional
+Maintainer: mizouh1984 <support@satmasterpro.org>
+Homepage: https://github.com/mizouh1984/SatMaster-Pro-mizou1984
+Source: https://github.com/mizouh1984/SatMaster-Pro-mizou1984
+Description: Official Full HD Blind Scan, Per-Satellite Bouquets, Live Feeds Hunter & OTA IPK releases.
+Filename: enigma2-plugin-extensions-satmasterpro_latest_all.ipk
+Size: 94086
+MD5Sum: 0af48dc76c3809fd35f9626c04505084
+SHA256sum: 1dfb59adc2586af0a65f8caebf0d7a0f24af2bd6162e6ae9885c4ca28c67b056
 
