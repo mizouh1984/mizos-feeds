@@ -1471,8 +1471,8 @@ Priority: optional
 Architecture: all
 Maintainer: mizouh1984
 Filename: mizos-update_1.0-r3_all.ipk
-Size: 148897
-MD5Sum: d0e0d40d64d727e47e70a69b5f172c21
-SHA256sum: 8f1e98f8e7301927d1a97944a4640e864d8216488a872f4518b0ecd0bdda9f12
+Size: 148895
+MD5Sum: 9be8678a57eb8e04216555444f680e12
+SHA256sum: c36e1008f0fbdaec2f58e708f5e67e7ae96064e42a6dab0b7dcbf8f8407a7e7a
 Description: MizOS 1.0 OTA update (auto Softcam bridge, OTA popup, 480x320 LCD, contrast fix)
 
