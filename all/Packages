@@ -1319,18 +1319,6 @@ HomePage: http://wireless.kernel.org/en/developers/Regulatory/CRDA
 License: ISC
 Priority: optional
 
-Package: mizos-update
-Version: 1.0-r2
-Section: base
-Priority: optional
-Architecture: all
-Maintainer: mizouh1984
-Filename: mizos-update_1.0-r2_all.ipk
-Size: 147400
-MD5Sum: afba2adda2b34220687158444005b5af
-SHA256sum: 01ec7bc2de83dfe22ad80b7643261093c561024a63eb8944c044cd8d68e615db
-Description: MizOS 1.0 logo, FHD VirtualKeyBoard skin and clean feeds update
-
 Package: enigma2-plugin-extensions-adhkar-mizou1984
 Version: 1.0.7
 Architecture: all
@@ -1461,4 +1449,16 @@ Filename: enigma2-plugin-extensions-satmasterpro_latest_all.ipk
 Size: 94086
 MD5Sum: 0af48dc76c3809fd35f9626c04505084
 SHA256sum: 1dfb59adc2586af0a65f8caebf0d7a0f24af2bd6162e6ae9885c4ca28c67b056
+
+Package: mizos-update
+Version: 1.0-r3
+Section: base
+Priority: optional
+Architecture: all
+Maintainer: mizouh1984
+Filename: mizos-update_1.0-r3_all.ipk
+Size: 149302
+MD5Sum: dc63180d80d23eb085d6d64f57160593
+SHA256sum: e8c2f3bc4125e573574ce3ebdc8ebbe6a6e83435d2ccc7cdea54fb9d2cf09dd5
+Description: MizOS 1.0 logo, FHD VirtualKeyBoard skin, auto update popup and clean feeds
 
