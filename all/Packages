@@ -1462,3 +1462,17 @@ MD5Sum: dc63180d80d23eb085d6d64f57160593
 SHA256sum: e8c2f3bc4125e573574ce3ebdc8ebbe6a6e83435d2ccc7cdea54fb9d2cf09dd5
 Description: MizOS 1.0 logo, FHD VirtualKeyBoard skin, auto update popup and clean feeds
 
+Package: enigma2-plugin-extensions-ajpanel
+Version: v10.8.6
+Description: Enigma2 Tools
+Maintainer: AMAJamry - https://github.com/AMAJamry/AJPanel
+Architecture: all
+Priority: optional
+Section: base
+Homepage: https://github.com/AMAJamry/AJPanel
+Recommends: xz (>= 5), zip, p7zip, unrar, bzip2, ffmpeg, python-requests | python3-requests, python-imaging | python3-pillow, ar (>= 2) | enigma2-plugin-extensions-opkg-tools | binutils
+Filename: enigma2-plugin-extensions-ajpanel_v10.8.6_all.ipk
+Size: 541714
+MD5Sum: 791373d8c09ac1aa0735475e717e24b8
+SHA256sum: b07ec8816d43ba00640e990af0fc5ed2507a4b0ffbeb9d5780dee73b59446daa
+
