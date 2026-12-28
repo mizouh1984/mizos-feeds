@@ -1699,14 +1699,14 @@ Size: 3992
 MD5Sum: 4934f618c836986c793b86dda7700db7
 
 Package: mizos-update
-Version: 1.0-r17
+Version: 1.0-r18
 Section: base
 Priority: optional
 Architecture: all
 Maintainer: mizouh1984
 Description: MizOS 1.0.r16 (PliExtraInfo OrbitalPosition, ChannelSelection contrast & key bars, FHD SecondInfoBar)
-Filename: mizos-update_1.0-r17_all.ipk
-Size: 1942127
-MD5Sum: b9b9fc2326b6955cf6ab2fad6ea532cd
-SHA256sum: cbdcf0cecb9506e29e96d5967ed1b2181e75d1c1ab6d711409ded34020d7c0af
+Filename: mizos-update_1.0-r18_all.ipk
+Size: 1942113
+MD5Sum: 99ffbaeb600575e9717685f79c0278aa
+SHA256sum: 4815b9130abe4b0134d51216ecf500d649e6eb5a79333a921ae24ccb38b8f935
 
