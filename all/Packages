@@ -1257,15 +1257,15 @@ Size: 91076
 MD5Sum: 91269784e500d721d2aa94036281a0d7
 
 Package: mizos-update
-Version: 1.0-r15
+Version: 1.0-r16
 Section: base
 Priority: optional
 Architecture: all
 Maintainer: mizouh1984
-Description: MizOS 1.0.r15 Signature Update (original ChannelSelection+PIG, SecondInfoBar EPG, direct raw OTA)
-Filename: mizos-update_1.0-r15_all.ipk
-Size: 1939889
-MD5Sum: 2cf87297ef6a18abdf1759d1daa470d3
+Description: MizOS 1.0.r16 (PliExtraInfo OrbitalPosition, ChannelSelection contrast & key bars, FHD SecondInfoBar)
+Filename: mizos-update_1.0-r16_all.ipk
+Size: 1939776
+MD5Sum: 9a1695d5077ff775c37a551e8bf79d51
 
 Package: netbase
 Version: 1:6.5-r0.2
