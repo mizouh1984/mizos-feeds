@@ -7,5 +7,4 @@ Maintainer: mizou1984
 Description: Clean OSCam 11964-803 (ARM OpenSSL 3) binary and init script for MizOS 1.0
 Filename: enigma2-plugin-softcams-oscam-mizos-arm_11964-803-r1_cortexa15hf-neon-vfpv4.ipk
 Size: 811949
-MD5Sum: 441313769c1109d8ec8cad48ead19013
-
+SHA256sum: 7823ec8105e460fe31bc875f2acd32471f55b87ccfc0b1ee2abb6bf8699f0b74
