@@ -1,0 +1,35 @@
+Package: enigma2-plugin-settings-mizos-ciefp-16sat
+Version: 20261229
+Description: Ciefp E2 Settings (16 Sats 42E-5W incl. 26E)
+Section: settings
+Priority: optional
+Maintainer: mizou1984
+Architecture: all
+Source: https://github.com/mizouh1984/mizos-feeds
+Filename: enigma2-plugin-settings-mizos-ciefp-16sat_20261229_all.ipk
+Size: 521708
+SHA256sum: 7917e3478eb8dc0e37edabb48d378da8322ff5ff632948ffba95cdb3d14b2244
+
+Package: enigma2-plugin-settings-mizos-ciefp-4sat-19e-16e-13e-08w
+Version: 20261229
+Description: Ciefp E2 Settings (19E-16E-13E-0.8W)
+Section: settings
+Priority: optional
+Maintainer: mizou1984
+Architecture: all
+Source: https://github.com/mizouh1984/mizos-feeds
+Filename: enigma2-plugin-settings-mizos-ciefp-4sat-19e-16e-13e-08w_20261229_all.ipk
+Size: 383899
+SHA256sum: d92847a6a832edda6a5dc95e5a1a8e8f432670d647a0dc5c8e1181e9f3a0b399
+
+Package: enigma2-plugin-settings-mizos-ciefp-motor-75e-34w
+Version: 20261229
+Description: Ciefp E2 Motor Settings (75E-34W incl. 7W)
+Section: settings
+Priority: optional
+Maintainer: mizou1984
+Architecture: all
+Source: https://github.com/mizouh1984/mizos-feeds
+Filename: enigma2-plugin-settings-mizos-ciefp-motor-75e-34w_20261229_all.ipk
+Size: 547779
+SHA256sum: 74b1fe91d8d61d166a828e9e41093c635f00ec0fc118ea1148499e21f46bc5b0
