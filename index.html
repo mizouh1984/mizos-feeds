@@ -1,1 +1,75 @@
-# MizOS Feeds
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MizOS 1.0 — Official Feeds</title>
+  <style>
+    :root { --bg: #0B0C10; --card: #13151B; --gold: #D4AF6A; --text: #EAEAEA; --muted: #9BA1A6; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; padding: 32px 16px; }
+    .wrap { max-width: 860px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 32px; }
+    .logo { display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border: 2px solid var(--gold); border-radius: 16px; font-weight: 800; font-size: 24px; color: var(--gold); letter-spacing: 1px; margin-bottom: 12px; }
+    h1 { font-size: 28px; color: var(--gold); letter-spacing: 0.5px; }
+    p.sub { color: var(--muted); margin-top: 6px; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .card { background: var(--card); border: 1px solid #242833; border-radius: 14px; padding: 20px; transition: border-color .2s; }
+    .card:hover { border-color: var(--gold); }
+    .card h2 { color: var(--gold); font-size: 17px; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 13px; line-height: 1.5; margin-bottom: 14px; }
+    a.btn { display: inline-block; padding: 8px 14px; border-radius: 8px; background: rgba(212,175,106,.12); border: 1px solid var(--gold); color: var(--gold); text-decoration: none; font-size: 13px; font-weight: 600; }
+    a.btn:hover { background: var(--gold); color: var(--bg); }
+    .devices { background: var(--card); border: 1px solid #242833; border-radius: 14px; padding: 20px; }
+    .devices h3 { color: var(--gold); font-size: 16px; margin-bottom: 12px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { font-size: 12px; padding: 5px 10px; border-radius: 999px; background: #1B1E27; border: 1px solid #2E3442; color: var(--text); }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">M2</div>
+      <h1>MizOS 1.0 Feeds</h1>
+      <p class="sub">OE-Alliance 5.6 &bull; Official Package &amp; Flash Online Feeds by mizou1984</p>
+    </header>
+    <div class="grid">
+      <div class="card">
+        <h2>Extensions (all/)</h2>
+        <p>Architecture-independent plugins, updates, network drivers, and MizOS tools (101 IPKs).</p>
+        <a class="btn" href="./all/Packages">View Index</a>
+      </div>
+      <div class="card">
+        <h2>Softcams (softcam/)</h2>
+        <p>Clean open-source binaries and init scripts only (no keys or subscriptions).</p>
+        <a class="btn" href="./softcam/Packages">View Index</a>
+      </div>
+      <div class="card">
+        <h2>Channel Settings (settings/)</h2>
+        <p>Clean ciefp Enigma2 multi-sat &amp; motor channel lists (4sat, 16sat, Motor 75E-34W).</p>
+        <a class="btn" href="./settings/Packages">View Index</a>
+      </div>
+      <div class="card">
+        <h2>Picons (picons/)</h2>
+        <p>Lightweight channel logo packs (coming soon).</p>
+        <a class="btn" href="./picons/">Open Folder</a>
+      </div>
+    </div>
+    <div class="devices">
+      <h3>Release v1.0-20261229 — Supported Receivers</h3>
+      <div class="tags">
+        <span class="tag">Vu+ Duo 4K SE (ARM — Tested)</span>
+        <span class="tag">Vu+ Uno 4K SE (ARM — Beta)</span>
+        <span class="tag">Vu+ Zero 4K (ARM — Beta)</span>
+        <span class="tag">Vu+ Zero (MIPS — Beta)</span>
+        <span class="tag">Vu+ Solo 4K (ARM — Building)</span>
+      </div>
+      <div style="margin-top:16px">
+        <a class="btn" href="https://github.com/mizouh1984/mizos-enigma2/releases/tag/v1.0-20261229">Download Latest Release</a>
+      </div>
+    </div>
+    <footer>MizOS 1.0 &bull; Hosted on GitHub Pages &bull; by mizou1984</footer>
+  </div>
+</body>
+</html>
