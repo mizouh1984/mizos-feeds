@@ -3,73 +3,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MizOS 1.0 — Official Feeds</title>
+  <title>MizOS 1.0 — Official Feeds &amp; Downloads</title>
   <style>
-    :root { --bg: #0B0C10; --card: #13151B; --gold: #D4AF6A; --text: #EAEAEA; --muted: #9BA1A6; }
+    :root { --bg: #0B0C10; --card: #13151B; --gold: #D4AF6A; --text: #EAEAEA; --muted: #9BA1A6; --line: #242833; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; padding: 32px 16px; }
-    .wrap { max-width: 860px; margin: 0 auto; }
-    header { text-align: center; margin-bottom: 32px; }
+    .wrap { max-width: 880px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 30px; }
     .logo { display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border: 2px solid var(--gold); border-radius: 16px; font-weight: 800; font-size: 24px; color: var(--gold); letter-spacing: 1px; margin-bottom: 12px; }
     h1 { font-size: 28px; color: var(--gold); letter-spacing: 0.5px; }
     p.sub { color: var(--muted); margin-top: 6px; font-size: 14px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-bottom: 28px; }
-    .card { background: var(--card); border: 1px solid #242833; border-radius: 14px; padding: 20px; transition: border-color .2s; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 24px; }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; transition: border-color .2s; }
     .card:hover { border-color: var(--gold); }
     .card h2 { color: var(--gold); font-size: 17px; margin-bottom: 6px; }
     .card p { color: var(--muted); font-size: 13px; line-height: 1.5; margin-bottom: 14px; }
     a.btn { display: inline-block; padding: 8px 14px; border-radius: 8px; background: rgba(212,175,106,.12); border: 1px solid var(--gold); color: var(--gold); text-decoration: none; font-size: 13px; font-weight: 600; }
     a.btn:hover { background: var(--gold); color: var(--bg); }
-    .devices { background: var(--card); border: 1px solid #242833; border-radius: 14px; padding: 20px; }
-    .devices h3 { color: var(--gold); font-size: 16px; margin-bottom: 12px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .tag { font-size: 12px; padding: 5px 10px; border-radius: 999px; background: #1B1E27; border: 1px solid #2E3442; color: var(--text); }
-    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-bottom: 24px; }
+    .panel-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+    .panel h3 { color: var(--gold); font-size: 17px; }
+    .total-badge { background: rgba(212,175,106,.14); border: 1px solid var(--gold); color: var(--gold); padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 700; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; }
+    td.num { text-align: right; color: var(--gold); font-weight: 700; }
+    .dl-link { color: var(--gold); text-decoration: none; font-weight: 600; }
+    .dl-link:hover { text-decoration: underline; }
+    .pill { font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid #2E3442; background: #1B1E27; color: var(--text); }
+    .pill.ok { border-color: #2E7D4A; color: #7EE2A8; }
+    .note { color: var(--muted); font-size: 12px; margin-top: 10px; }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 24px; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <div class="logo">M2</div>
-      <h1>MizOS 1.0 Feeds</h1>
-      <p class="sub">OE-Alliance 5.6 &bull; Official Package &amp; Flash Online Feeds by mizou1984</p>
+      <h1>MizOS 1.0 Feeds &amp; Downloads</h1>
+      <p class="sub">OE-Alliance 5.6 &bull; Official Package, Channel Settings &amp; Flash Online Feeds by mizou1984</p>
     </header>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h3>Live Download Statistics — v1.0-20261229</h3>
+        <span class="total-badge" id="total-downloads">Total: Loading…</span>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Receiver</th>
+            <th>Status</th>
+            <th>Size</th>
+            <th style="text-align:right">Downloads</th>
+            <th style="text-align:right">File</th>
+          </tr>
+        </thead>
+        <tbody id="stats-body">
+          <tr><td colspan="5" style="color:#9BA1A6">Loading live stats from GitHub…</td></tr>
+        </tbody>
+      </table>
+      <div style="margin-top:16px">
+        <a class="btn" href="https://github.com/mizouh1984/mizos-enigma2/releases/tag/v1.0-20261229">Open Release Page</a>
+      </div>
+      <p class="note" id="stats-note">Live counts are fetched directly from the GitHub Releases API.</p>
+    </div>
+
     <div class="grid">
       <div class="card">
         <h2>Extensions (all/)</h2>
-        <p>Architecture-independent plugins, updates, network drivers, and MizOS tools (101 IPKs).</p>
+        <p>Architecture-independent plugins, updates, network drivers, epgimport-sources, and MizOS tools (102 IPKs).</p>
         <a class="btn" href="./all/Packages">View Index</a>
       </div>
       <div class="card">
         <h2>Softcams (softcam/)</h2>
-        <p>Clean open-source binaries and init scripts only (no keys or subscriptions).</p>
+        <p>Clean open-source OSCam binaries for ARM &amp; MIPS (2 IPKs — binary &amp; init script only).</p>
         <a class="btn" href="./softcam/Packages">View Index</a>
       </div>
       <div class="card">
         <h2>Channel Settings (settings/)</h2>
-        <p>Clean ciefp Enigma2 multi-sat &amp; motor channel lists (4sat, 16sat, Motor 75E-34W).</p>
+        <p>Clean ciefp Enigma2 multi-sat &amp; motor channel lists (3 IPKs: 4sat, 16sat, Motor 75E-34W).</p>
         <a class="btn" href="./settings/Packages">View Index</a>
       </div>
       <div class="card">
-        <h2>Picons (picons/)</h2>
-        <p>Lightweight channel logo packs (coming soon).</p>
-        <a class="btn" href="./picons/">Open Folder</a>
+        <h2>ARM Plugins (cortexa15hf)</h2>
+        <p>Architecture-specific ARM packages including EPGImport, SubsSupport, and Dream-Explorer.</p>
+        <a class="btn" href="./cortexa15hf-neon-vfpv4/Packages">View Index</a>
       </div>
     </div>
-    <div class="devices">
-      <h3>Release v1.0-20261229 — Supported Receivers</h3>
-      <div class="tags">
-        <span class="tag">Vu+ Duo 4K SE (ARM — Tested)</span>
-        <span class="tag">Vu+ Uno 4K SE (ARM — Beta)</span>
-        <span class="tag">Vu+ Zero 4K (ARM — Beta)</span>
-        <span class="tag">Vu+ Zero (MIPS — Beta)</span>
-        <span class="tag">Vu+ Solo 4K (ARM — Beta)</span>
-      </div>
-      <div style="margin-top:16px">
-        <a class="btn" href="https://github.com/mizouh1984/mizos-enigma2/releases/tag/v1.0-20261229">Download Latest Release</a>
-      </div>
-    </div>
+
     <footer>MizOS 1.0 &bull; Hosted on GitHub Pages &bull; by mizou1984</footer>
   </div>
+
+  <script>
+    const MODEL_MAP = {
+      vuduo4kse: ["Vu+ Duo 4K SE", "Tested", true],
+      vusolo4k:  ["Vu+ Solo 4K",   "Beta",   false],
+      vuuno4kse: ["Vu+ Uno 4K SE", "Beta",   false],
+      vuzero4k:  ["Vu+ Zero 4K",   "Beta",   false],
+      vuzero:    ["Vu+ Zero",      "Beta",   false]
+    };
+    const API_URL = "https://api.github.com/repos/mizouh1984/mizos-enigma2/releases/tags/v1.0-20261229";
+
+    fetch(API_URL)
+      .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(data => {
+        const tbody = document.getElementById("stats-body");
+        tbody.innerHTML = "";
+        let total = 0;
+        const assets = (data.assets || []).filter(a => a.name.endsWith(".zip"));
+        assets.forEach(a => {
+          total += a.download_count || 0;
+          const m = a.name.match(/MizOS-1\.0-([a-z0-9]+)-/i);
+          const key = m ? m[1].toLowerCase() : "";
+          const info = MODEL_MAP[key] || [a.name, "Beta", false];
+          const mb = (a.size / (1024 * 1024)).toFixed(0) + " MB";
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td><strong>${info[0]}</strong></td>
+            <td><span class="pill ${info[2] ? "ok" : ""}">${info[1]}</span></td>
+            <td>${mb}</td>
+            <td class="num">${(a.download_count || 0).toLocaleString()}</td>
+            <td style="text-align:right"><a class="dl-link" href="${a.browser_download_url}">Download</a></td>
+          `;
+          tbody.appendChild(tr);
+        });
+        document.getElementById("total-downloads").textContent = "Total: " + total.toLocaleString() + " downloads";
+      })
+      .catch(() => {
+        document.getElementById("total-downloads").textContent = "Total: Unavailable";
+        document.getElementById("stats-body").innerHTML =
+          '<tr><td colspan="5" style="color:#9BA1A6">Could not load live stats right now. Open the Release Page directly.</td></tr>';
+      });
+  </script>
 </body>
 </html>
