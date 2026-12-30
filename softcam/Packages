@@ -8,3 +8,14 @@ Description: Clean OSCam 11964-803 (ARM OpenSSL 3) binary and init script for Mi
 Filename: enigma2-plugin-softcams-oscam-mizos-arm_11964-803-r1_cortexa15hf-neon-vfpv4.ipk
 Size: 811949
 SHA256sum: 7823ec8105e460fe31bc875f2acd32471f55b87ccfc0b1ee2abb6bf8699f0b74
+
+Package: enigma2-plugin-softcams-oscam-mizos-mips
+Version: 12099-r3
+Section: softcam
+Priority: optional
+Architecture: mips32el
+Maintainer: mizou1984
+Description: Clean OSCam 12099-r3 (MIPS32EL OpenSSL 3) binary and init script for MizOS 1.0
+Filename: enigma2-plugin-softcams-oscam-mizos-mips_12099-r3_mips32el.ipk
+Size: 756952
+SHA256sum: b0e46b8ada99f14cebb57f95b6efb7d15da7d80bb2c1cd01375e0f8baf5ae1df
