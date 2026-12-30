@@ -1,7 +1,7 @@
 import os, re, io, gzip, tarfile, hashlib, subprocess, tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-DIRS = ["all", "softcam", "settings", "picons"]
+DIRS = ["all", "softcam", "settings", "picons", "cortexa15hf-neon-vfpv4"]
 
 def read_control(ipk_path):
     with open(ipk_path, "rb") as f:

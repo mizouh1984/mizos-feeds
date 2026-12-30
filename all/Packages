@@ -828,6 +828,25 @@ Filename: enigma2-skindefault_1.0+git281+cd30a900+cd30a90f74-r3_all.ipk
 Size: 1143594
 SHA256sum: 1cc21f2d85bb783d3f2057dee014be0dc7303bb06d9137e291eaf928ebf751ce
 
+Package: epgimport-sources
+Version: 20260415-git12+4eaaa700+4eaaa70fca-r0
+Description: enigma2 sources and channels for the EPG importer
+ enigma2 sources and channels for the EPG importer.
+Section: base
+Priority: optional
+Maintainer: oe-alliance
+License: GPL-2.0-or-later
+Architecture: all
+OE: epgimport-sources
+Homepage: https://github.com/mizouh1984/mizos-enigma2
+Provides: epgimport-rytec
+Replaces: epgimport-rytec
+Conflicts: epgimport-rytec
+Source: epgimport-sources.bb
+Filename: epgimport-sources_20260415-git12+4eaaa700+4eaaa70fca-r0_all.ipk
+Size: 4238
+SHA256sum: fa4b1a5c56a4d4f064763223f0deae6c8a4f9b9ff3264dba8ddbc8178d5bc2ce
+
 Package: firmware-carl9170
 Version: 1.9.5-r0
 Description: Firmware for CARL9170
