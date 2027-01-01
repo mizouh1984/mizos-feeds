@@ -98,12 +98,13 @@
 
   <script>
     const MODEL_MAP = {
-      vuduo4kse: ["Vu+ Duo 4K SE", "Tested", true],
-      vusolo4k:  ["Vu+ Solo 4K",   "Beta",   false],
-      vuuno4kse: ["Vu+ Uno 4K SE", "Beta",   false],
-      vuzero4k:  ["Vu+ Zero 4K",   "Beta",   false],
-      vuzero:    ["Vu+ Zero",      "Beta",   false],
-      sf8008:    ["Octagon SF8008 4K UHD", "Beta", false]
+      vuduo4kse:    ["Vu+ Duo 4K SE",           "Tested", true],
+      vusolo4k:     ["Vu+ Solo 4K",             "Beta",   false],
+      vuuno4kse:    ["Vu+ Uno 4K SE",           "Beta",   false],
+      vuzero4k:     ["Vu+ Zero 4K",             "Beta",   false],
+      vuzero:       ["Vu+ Zero",                "Beta",   false],
+      sf8008:       ["Octagon SF8008 4K UHD",   "Beta",   false],
+      novaler4kpro: ["Novaler Multibox 4K PRO", "Beta",   false]
     };
     const API_URL = "https://api.github.com/repos/mizouh1984/mizos-enigma2/releases/tags/v1.0-20261229";
 
@@ -122,6 +123,7 @@
           let label = info[0];
           if (a.name.endsWith("_recovery_emmc.zip")) label += " — Recovery eMMC";
           else if (a.name.endsWith("_mmc.zip")) label += " — MMC";
+          else if (a.name.endsWith("_multi.zip")) label += " — Multiboot";
           const mb = (a.size / (1024 * 1024)).toFixed(0) + " MB";
           const tr = document.createElement("tr");
           tr.innerHTML = `
