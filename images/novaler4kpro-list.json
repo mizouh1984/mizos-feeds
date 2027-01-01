@@ -1,0 +1,14 @@
+{
+  "MizOS 1.0": {
+    "MizOS-1.0-novaler4kpro-20270101_multi.zip": {
+      "name": "MizOS 1.0 (2027-01-01) - Novaler Multibox 4K PRO (Multiboot - Beta)",
+      "link": "https://github.com/mizouh1984/mizos-enigma2/releases/download/v1.0-20261229/MizOS-1.0-novaler4kpro-20270101_multi.zip",
+      "date": "20270101"
+    },
+    "MizOS-1.0-novaler4kpro-20270101_recovery_emmc.zip": {
+      "name": "MizOS 1.0 (2027-01-01) - Novaler Multibox 4K PRO (Recovery eMMC - Beta)",
+      "link": "https://github.com/mizouh1984/mizos-enigma2/releases/download/v1.0-20261229/MizOS-1.0-novaler4kpro-20270101_recovery_emmc.zip",
+      "date": "20270101"
+    }
+  }
+}
