@@ -1,30 +1,6 @@
-{
-  "sf8008": [
-    {
-      "machine": "sf8008",
-      "brand": "Octagon",
-      "model": "SF8008 4K UHD",
-      "distro": "MizOS",
-      "version": "1.0",
-      "date": "20270101",
-      "status": "Beta - Untested on Hardware",
-      "type": "mmc",
-      "filename": "MizOS-1.0-sf8008-20270101_mmc.zip",
-      "url": "https://github.com/mizouh1984/mizos-enigma2/releases/download/v1.0-20261229/MizOS-1.0-sf8008-20270101_mmc.zip",
-      "size": "168 MB"
-    },
-    {
-      "machine": "sf8008",
-      "brand": "Octagon",
-      "model": "SF8008 4K UHD",
-      "distro": "MizOS",
-      "version": "1.0",
-      "date": "20270101",
-      "status": "Beta - Untested on Hardware",
-      "type": "recovery_emmc",
-      "filename": "MizOS-1.0-sf8008-20270101_recovery_emmc.zip",
-      "url": "https://github.com/mizouh1984/mizos-enigma2/releases/download/v1.0-20261229/MizOS-1.0-sf8008-20270101_recovery_emmc.zip",
-      "size": "179 MB"
-    }
+[
+  [
+    "MizOS",
+    "https://mizouh1984.github.io/mizos-feeds/images/sf8008-list.json"
   ]
-}
+]
