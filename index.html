@@ -102,7 +102,8 @@
       vusolo4k:  ["Vu+ Solo 4K",   "Beta",   false],
       vuuno4kse: ["Vu+ Uno 4K SE", "Beta",   false],
       vuzero4k:  ["Vu+ Zero 4K",   "Beta",   false],
-      vuzero:    ["Vu+ Zero",      "Beta",   false]
+      vuzero:    ["Vu+ Zero",      "Beta",   false],
+      sf8008:    ["Octagon SF8008 4K UHD", "Beta", false]
     };
     const API_URL = "https://api.github.com/repos/mizouh1984/mizos-enigma2/releases/tags/v1.0-20261229";
 
@@ -118,10 +119,13 @@
           const m = a.name.match(/MizOS-1\.0-([a-z0-9]+)-/i);
           const key = m ? m[1].toLowerCase() : "";
           const info = MODEL_MAP[key] || [a.name, "Beta", false];
+          let label = info[0];
+          if (a.name.endsWith("_recovery_emmc.zip")) label += " — Recovery eMMC";
+          else if (a.name.endsWith("_mmc.zip")) label += " — MMC";
           const mb = (a.size / (1024 * 1024)).toFixed(0) + " MB";
           const tr = document.createElement("tr");
           tr.innerHTML = `
-            <td><strong>${info[0]}</strong></td>
+            <td><strong>${label}</strong></td>
             <td><span class="pill ${info[2] ? "ok" : ""}">${info[1]}</span></td>
             <td>${mb}</td>
             <td class="num">${(a.download_count || 0).toLocaleString()}</td>
