@@ -1,0 +1,14 @@
+{
+  "MizOS 1.0": {
+    "MizOS-1.0-ustym4kpro-20270102_mmc.zip": {
+      "name": "MizOS 1.0 - uClan Ustym 4K PRO (2027-01-02) [MMC / Multiboot]",
+      "link": "https://github.com/mizouh1984/mizos-enigma2/releases/download/v1.0-20261229/MizOS-1.0-ustym4kpro-20270102_mmc.zip",
+      "date": "20270102"
+    },
+    "MizOS-1.0-ustym4kpro-20270102_recovery_emmc.zip": {
+      "name": "MizOS 1.0 - uClan Ustym 4K PRO (2027-01-02) [Recovery eMMC]",
+      "link": "https://github.com/mizouh1984/mizos-enigma2/releases/download/v1.0-20261229/MizOS-1.0-ustym4kpro-20270102_recovery_emmc.zip",
+      "date": "20270102"
+    }
+  }
+}
